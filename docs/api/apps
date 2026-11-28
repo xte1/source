@@ -111,6 +111,42 @@
     ]
   },
   {
+    "name": "AyuGram",
+    "bundleIdentifier": "com.example.source.ayugram",
+    "developerName": "@iKiraPlus",
+    "subtitle": "اخيراً Ayugram نسخة الايفون ولكن !",
+    "localizedDescription": "نسخة التيليكرام Ayugram الإصدار المعدل بعد حذفه من الابستور وهذه ابرز ميزاته :\n- الاحتفاظ بالرسائل المحذوفة حتى بعد حذفها من المرسل مع إمكانية تغيير لون الرسائل المحذوفة وأيقونة الحذف وحفظ سجل التعديلات لمعرفة محتوى الرسائل قبل تعديلها.\n- وضع الشبح لإخفاء علامة قراءة الرسائل ومشاهدة القصص وحالة الاتصال وظهور عبارة جاري الكتابة مع إمكانية فتح التطبيق دون الظهور متصلاً مع إمكانية مشاهدة الصور المؤقتة عدة مرات.\n- إمكانية حفظ وتحويل المحتوى الخاص والمقيد في القنوات والمجموعات الخاصة وحتى القصص ( لا يشمل حفظ الصور المؤقتة احذر ).\n- حفظ الصور والفيديوهات والملفات  تلقائياً داخل مجلد مخصص مع تحديد مساحة التخزين وإمكانية تصدير البيانات المحفوظة واستعادتها.\n- حفظ وقت قراءة الرسائل وتاريخ آخر ظهور للأشخاص الذين يخفون ظهورهم مع إمكانية إخفاء المحادثات مع المستخدمين المحظورين وتصفية المحادثات.\n- إزالة الإعلانات من تيليكرام وإرسال الرسائل بدون صوت أو جدولتها لإرسالها لاحقاً ويمكنك تفعيل بعض خصائص اشتراك تيليكرام بريميوم محلياً ( تظهر لك فقط ).\nقمت بعمل إصلاح لاشعارات التطبيق حيث أصبحت تعمل حتى لو خ",
+    "versions": [
+      {
+        "version": "13.0",
+        "date": "2026-11-11",
+        "size": 96678707,
+        "downloadURL": "https://t.me/iKiraPlus/951?embed=1&mode=tme&file=AyuGram-13.0-original.ipa",
+        "localizedDescription": "نسخة التيليكرام Ayugram الإصدار المعدل بعد حذفه من الابستور وهذه ابرز ميزاته :\n- الاحتفاظ بالرسائل المحذوفة حتى بعد حذفها من المرسل مع إمكانية تغيير لون الرسائل المحذوفة وأيقونة الحذف وحفظ سجل التعديلات لمعرفة محتوى الرسائل قبل تعديلها.\n- وضع الشبح لإخفاء علامة قراءة الرسائل ومشاهدة القصص وحالة الاتصال وظهور عبارة جاري الكتابة مع إمكانية فتح التطبيق دون الظهور متصلاً مع إمكانية مشاهدة الصور المؤقتة عدة مرات.\n- إمكانية حفظ وتحويل المحتوى الخاص والمقيد في القنوات والمجموعات الخاصة وحتى القصص ( لا يشمل حفظ الصور المؤقتة احذر ).\n- حفظ الصور والفيديوهات والملفات  تلقائياً داخل مجلد مخصص مع تحديد مساحة التخزين وإمكانية تصدير البيانات المحفوظة واستعادتها.\n- حفظ وقت قراءة الرسائل وتاريخ آخر ظهور للأشخاص الذين يخفون ظهورهم مع إمكانية إخفاء المحادثات مع المستخدمين المحظورين وتصفية المحادثات.\n- إزالة الإعلانات من تيليكرام وإرسال الرسائل بدون صوت أو جدولتها لإرسالها لاحقاً ويمكنك تفعيل بعض خصائص اشتراك تيليكرام بريميوم محلياً ( تظهر لك فقط ).\nقمت بعمل إصلاح لاشعارات التطبيق حيث أصبحت تعمل حتى لو خ",
+        "minOSVersion": "15.0",
+        "telegramMessageId": 951,
+        "telegramChannel": "iKiraPlus",
+        "telegramPostURL": "https://t.me/iKiraPlus/951",
+        "sourceType": "telegram_attachment_reference"
+      },
+      {
+        "version": "1.0",
+        "date": "2026-11-10",
+        "size": 0,
+        "downloadURL": "https://apps.apple.com/us/app/ayugram/id6807114595?l=ar",
+        "localizedDescription": "اخيراً Ayugram نسخة الايفون ولكن !\nلطالما كنت احسد مستخدمي الاندرويد ان لديهم نسخة التيليكرام Ayugram لما فيها من ميزات عديده تفوق اغلب ميزات نسخ الـ ios وبعد ان صدرت نسخة رسمياً قبل 5 ايام وتجربتها اكتشفت خيبة الامل.\nالنسخة من الاساس لا تعود لمطور Ayugram الاصلي فعلياً وتم تقليدها تقريباً ونقل بعض الميزات منها مثلا :\n- وضع الشبح بالكامل داخل المحادثات والقصص.\n- حفظ المحتوى المقيد بالكامل وامكانية حفظة وتحويله ( يشمل حفظ القصص ).\n- مشاهدة الرسائل المحذوفة والرسائل المعدلة مع امكانية حفظها وتصديرها.\n- الغاء الاعلانات بالكامل مع امكانية  تفعيل مميزات التيليكرام المميز محلياً ( تظهر لك فقط).\nالمميزات تعتبر اساسية وممتازة نسبياً لكنها لا تطابق كل ميزات نسخة الاندرويد حيث ان هناك ميزات لم تضاف مثلا ترجمة المحادثات، تلوين وترتيب الازرار والقوائم، ميزة حفظ الصور المؤقتة ( النسخة الحالية لا يوجد بها زر للحفظ واذا قمت بأخذ لقطة شاشة سيفضحك) والعديد من الميزات الاخرى.\nغالباً سيكون هناك تحديثات جديدة للتطبيق حتى لو تم حذف النسخة الاصلية سيكون لها تحديثات خارجية بصيغة ipa.\nhttps://apps.apple.com/u",
+        "minOSVersion": "15.0",
+        "telegramMessageId": 936,
+        "telegramChannel": "iKiraPlus",
+        "telegramPostURL": "https://t.me/iKiraPlus/936",
+        "sourceType": "external_link",
+        "externalLinks": [
+          "https://apps.apple.com/us/app/ayugram/id6807114595?l=ar"
+        ]
+      }
+    ]
+  },
+  {
     "name": "Bowmasters-IPAOMTK.com",
     "bundleIdentifier": "com.example.source.bowmasters.ipaomtk.com",
     "developerName": "@ipaomtk",
@@ -222,6 +258,27 @@
         "minOSVersion": "15.0",
         "telegramMessageId": 8786,
         "telegramChannel": "ipaomtk"
+      }
+    ]
+  },
+  {
+    "name": "Datamanager",
+    "bundleIdentifier": "com.example.source.datamanager",
+    "developerName": "@iKiraPlus",
+    "subtitle": "Datamanager_1.3.ipa",
+    "localizedDescription": "قمت اليوم بالتعديل على تطبيق Datamanger مدير التنزيلات الأفضل للايفون وابرز التعديلات والاضافات كانت :\n- إضافة ميزة الجزيرة التفاعلية لعرض نسبة التحميل بشكل حقيقي وبمتابعة مستمرة عند الخروج من التطبيق.\n- حل مشكلة فقدان صيغة الملفات حيث يمكنك تحميل اي ملف وسيقوم بتحديد صيغة الملف سؤاء كان ipa او zip ( سابقاً كان يقوم بالتحميل ولا يحدد صيغة الملف ).\n- حل مشكلة توقف التحميل وضياع الملفات، الآن تستطيع إستكمال التحميل حتى لو توقف التحميل بسبب انقطاع الإنترنت او ضعف الإنترنت ولعدة مرات بدون انقطاع.\nمن خلال هذا التطبيق تستطيع الآن تحميل اي ملف من موقعي او باقي المواقع بشكل سلس دون مشاكل الإنقطاع او بطء التحميل كما في سفاري.",
+    "versions": [
+      {
+        "version": "1.0",
+        "date": "2026-11-02",
+        "size": 29674700,
+        "downloadURL": "https://t.me/iKiraPlus/882?embed=1&mode=tme&file=Datamanager_1.3.ipa",
+        "localizedDescription": "قمت اليوم بالتعديل على تطبيق Datamanger مدير التنزيلات الأفضل للايفون وابرز التعديلات والاضافات كانت :\n- إضافة ميزة الجزيرة التفاعلية لعرض نسبة التحميل بشكل حقيقي وبمتابعة مستمرة عند الخروج من التطبيق.\n- حل مشكلة فقدان صيغة الملفات حيث يمكنك تحميل اي ملف وسيقوم بتحديد صيغة الملف سؤاء كان ipa او zip ( سابقاً كان يقوم بالتحميل ولا يحدد صيغة الملف ).\n- حل مشكلة توقف التحميل وضياع الملفات، الآن تستطيع إستكمال التحميل حتى لو توقف التحميل بسبب انقطاع الإنترنت او ضعف الإنترنت ولعدة مرات بدون انقطاع.\nمن خلال هذا التطبيق تستطيع الآن تحميل اي ملف من موقعي او باقي المواقع بشكل سلس دون مشاكل الإنقطاع او بطء التحميل كما في سفاري.",
+        "minOSVersion": "15.0",
+        "telegramMessageId": 882,
+        "telegramChannel": "iKiraPlus",
+        "telegramPostURL": "https://t.me/iKiraPlus/882",
+        "sourceType": "telegram_attachment_reference"
       }
     ]
   },
@@ -426,6 +483,27 @@
         "minOSVersion": "15.0",
         "telegramMessageId": 10125,
         "telegramChannel": "ipaomtk"
+      }
+    ]
+  },
+  {
+    "name": "Ksign Neo",
+    "bundleIdentifier": "com.example.source.ksign.neo",
+    "developerName": "@iKiraPlus",
+    "subtitle": "Ksign Neo-1.6.1.ipa",
+    "localizedDescription": "تحديث كيساين الاخير.\nقمت بالتعديل على التطبيق وابرز الاضافات والتحسينات كانت :\n- حل مشكلة تجمد التثبيت بالكامل حيث قمت بتغيير سيرفر التثبيت كلياً.\n- اضافة ميزة التحميل والتوقيع  والتثبيت التلقائية بالخلفية عن طريق الـAppstore والسورسات داخل التطبيق.\n- دعم ميزة عرض عداد التحميل او نسبة التحميل في الجزيرة التفاعلية للاجهزة المدعومة.\n- اضافة زر منفصل يقوم بتكرار التطبيقات المراد توقيعها تلقائياً.\n- اضافة ميزة منع الاعلانات واصلاح مشاكل التطبيقات عند التوقيع بالتالي تستطيع تثبيت اي تطبيق عبر كيساين وسيقوم بحذف اعلاناته تلقائياً.",
+    "versions": [
+      {
+        "version": "1.0",
+        "date": "2026-10-27",
+        "size": 16567500,
+        "downloadURL": "https://t.me/iKiraPlus/826?embed=1&mode=tme&file=Ksign%20Neo-1.6.1.ipa",
+        "localizedDescription": "تحديث كيساين الاخير.\nقمت بالتعديل على التطبيق وابرز الاضافات والتحسينات كانت :\n- حل مشكلة تجمد التثبيت بالكامل حيث قمت بتغيير سيرفر التثبيت كلياً.\n- اضافة ميزة التحميل والتوقيع  والتثبيت التلقائية بالخلفية عن طريق الـAppstore والسورسات داخل التطبيق.\n- دعم ميزة عرض عداد التحميل او نسبة التحميل في الجزيرة التفاعلية للاجهزة المدعومة.\n- اضافة زر منفصل يقوم بتكرار التطبيقات المراد توقيعها تلقائياً.\n- اضافة ميزة منع الاعلانات واصلاح مشاكل التطبيقات عند التوقيع بالتالي تستطيع تثبيت اي تطبيق عبر كيساين وسيقوم بحذف اعلاناته تلقائياً.",
+        "minOSVersion": "15.0",
+        "telegramMessageId": 826,
+        "telegramChannel": "iKiraPlus",
+        "telegramPostURL": "https://t.me/iKiraPlus/826",
+        "sourceType": "telegram_attachment_reference"
       }
     ]
   },
@@ -658,6 +736,39 @@
     ]
   },
   {
+    "name": "VoidGram",
+    "bundleIdentifier": "com.example.source.voidgram",
+    "developerName": "@iKiraPlus",
+    "subtitle": "VoidGram_13.1.3.ipa",
+    "localizedDescription": "أفضل نسخة تيليكرام وصلت !!\n- دعم ميزة الاشعارات بشكل شامل حيث ستصل الاشعارات بأقصى سرعه وستظهر اسم المرسل ومحتوى الرسالة وصورة المرسل ( الاشعارات تضم ميزة مراقبة الرسائل المحذوفة وستصلك عندما يحذف احد رسالة ).\n- ميزة وضع الشبح بالكامل حيث لإخفاء اخر ضهور وقراءة الرسائل والقصص واخفاء إشعارات الكتابة وتسجيل الفويسات ورفع الملفات وتشمل أيضاً المحادثات الخاصة المؤقتة السرية ( يمكنك التحكم بوضع الشبح واستثناء بعض المحادثات منه ).\n- سجل ارشيف متكامل يقوم بحفظ جميع الرسائل المحذوفة والرسائل المعدلة ويضهر جميع الوسائط والملفات التي قمت بحفظها ويظهر أيضاً من قام بتغيير صورته او اسمه اذا كان من جهات اتصالك ( مدة الأرشيف أسبوع ويمكنك تصديره وحفظة بالكامل ).\n- ميزة تحويل الفيديو الى فويس وأيضاً يمكنك تحويل الفيديو العادي الى فيديو نوت دائري والتحكم بموضع الدائرة والتصغير والتكبير قبل الإرسال كما يمكنك ارسال الملفات الصوتية والاغاني الى فويس.\n- ميزة البحث المتقدمة حيث يمكنك البحث عن أشخاص معينين عبر الايديid او عبر اسماءهم العادية او المعرف الخاص بهم وسيعطيك بحث مفصل دقيق جداً.\n- قسم تخصيص ومظهر مت",
+    "versions": [
+      {
+        "version": "13.1.1",
+        "date": "2026-11-13",
+        "size": 118698803,
+        "downloadURL": "https://t.me/iKiraPlus/967?embed=1&mode=tme&file=VoidGram-13.1.1-Arabic.ipa",
+        "localizedDescription": "أفضل نسخة تيليكرام وصلت !!\n- دعم ميزة الاشعارات بشكل شامل حيث ستصل الاشعارات بأقصى سرعه وستظهر اسم المرسل ومحتوى الرسالة وصورة المرسل ( الاشعارات تضم ميزة مراقبة الرسائل المحذوفة وستصلك عندما يحذف احد رسالة ).\n- ميزة وضع الشبح بالكامل حيث لإخفاء اخر ضهور وقراءة الرسائل والقصص واخفاء إشعارات الكتابة وتسجيل الفويسات ورفع الملفات وتشمل أيضاً المحادثات الخاصة المؤقتة السرية ( يمكنك التحكم بوضع الشبح واستثناء بعض المحادثات منه ).\n- سجل ارشيف متكامل يقوم بحفظ جميع الرسائل المحذوفة والرسائل المعدلة ويضهر جميع الوسائط والملفات التي قمت بحفظها ويظهر أيضاً من قام بتغيير صورته او اسمه اذا كان من جهات اتصالك ( مدة الأرشيف أسبوع ويمكنك تصديره وحفظة بالكامل ).\n- ميزة تحويل الفيديو الى فويس وأيضاً يمكنك تحويل الفيديو العادي الى فيديو نوت دائري والتحكم بموضع الدائرة والتصغير والتكبير قبل الإرسال كما يمكنك ارسال الملفات الصوتية والاغاني الى فويس.\n- ميزة البحث المتقدمة حيث يمكنك البحث عن أشخاص معينين عبر الايديid او عبر اسماءهم العادية او المعرف الخاص بهم وسيعطيك بحث مفصل دقيق جداً.\n- قسم تخصيص ومظهر مت",
+        "minOSVersion": "15.0",
+        "telegramMessageId": 967,
+        "telegramChannel": "iKiraPlus",
+        "telegramPostURL": "https://t.me/iKiraPlus/967",
+        "sourceType": "telegram_attachment_reference"
+      },
+      {
+        "version": "1.0",
+        "date": "2026-11-26",
+        "size": 121425100,
+        "downloadURL": "https://t.me/iKiraPlus/1024?embed=1&mode=tme&file=VoidGram_13.1.3.ipa",
+        "localizedDescription": "فويدكرام التحديث الجديد مع العديد من من الإضافات والإصلاحات :\n- ميزة تسجيل المكالمات الصوتية والفيديو ( بدون علم الطرف الآخر ) ، مع إمكانية حفظها في المعرض او أرشيف النسخة او حتى مشاركتها في محادثات حسابك.\n- ميزة ارسل الملفات وترتيبها ووضع لها صورة مصغرة واسم مخصص ووصف مخصص ( لا حاجة للبوتات بعد الان ).\n- ميزة فرز الرسائل حيث يمكنك كتابة معرف اي شخص تعرفه وسيقوم بأظهار لك جميع رسائلة مع إمكانية الفرز ( مثلاً مشاهدة الفويسات فقط او مشاهدة الملفات فقط ) وتشمل جميع المحادثات والمجموعات المشتركة بينكم حتى لو غادرها.\n- ميزة الطلاب حيث يمكنك تحويل مجموعة صور الى ملف pdf او العكس وترتيبه وفق مقاس معين وحفظة في الملفات او ارسالة الى المحادثات مع اختيار اسم الملف ووضع له صورة مصغرة.\n- إضافة ميزة استخراج جميع المعرفات ( اليوزرات ) من اي قناة بمجرد وضع رابطها ( لا أعرف فائدة هذه الميزة لكنها طلبت من قبل بعض الستوكرية ).\n- إضافة ميزة البروكسي المدمجة تلقائياً بالتالي لا حاجة للبحث المستمر عنهم او فتح vpn وفي محاولة يائسة قمت بدمج بروكسي أساسي قد يحل مشكلة الاتصال في بعض الاوقات.\n- إضافة ميزة التحم",
+        "minOSVersion": "15.0",
+        "telegramMessageId": 1024,
+        "telegramChannel": "iKiraPlus",
+        "telegramPostURL": "https://t.me/iKiraPlus/1024",
+        "sourceType": "telegram_attachment_reference"
+      }
+    ]
+  },
+  {
     "name": "WizardiOS_8BP",
     "bundleIdentifier": "com.example.source.wizardios.8bp",
     "developerName": "@ipaomtk",
@@ -872,6 +983,30 @@
     ]
   },
   {
+    "name": "انستقرام نسخة Sparkle أصبح يدعم ميزة إخفاء المتابعين والأشخاص الذين تتابعهم.",
+    "bundleIdentifier": "com.example.source.sparkle",
+    "developerName": "@iKiraPlus",
+    "subtitle": "انستقرام نسخة Sparkle أصبح يدعم ميزة إخفاء المتابعين والأشخاص الذين تتابعهم.",
+    "localizedDescription": "انستقرام نسخة Sparkle أصبح يدعم ميزة إخفاء المتابعين والأشخاص الذين تتابعهم.\nالجميل بالأمر ان النسخة أضافت حماية أكثر لمنع المتطفلين على سبيل المثال اذا كنت تتابع مشهور معين وقام صديقك بالبحث عن حسابك في قائمة متابعين المشهور لن يجدك ، نفس الشيء ينطبق اذا قام بالبحث بمتابعين شخص يتابعك بالتالي من الاستحالة أن يعرف احد من تتابع ومن يتابعك.\nhttps://ipastore.pages.dev/?app=instagram-Sparkle-com.burbn.instagram",
+    "versions": [
+      {
+        "version": "1.0",
+        "date": "2026-11-05",
+        "size": 0,
+        "downloadURL": "https://ipastore.pages.dev/?app=instagram-Sparkle-com.burbn.instagram",
+        "localizedDescription": "انستقرام نسخة Sparkle أصبح يدعم ميزة إخفاء المتابعين والأشخاص الذين تتابعهم.\nالجميل بالأمر ان النسخة أضافت حماية أكثر لمنع المتطفلين على سبيل المثال اذا كنت تتابع مشهور معين وقام صديقك بالبحث عن حسابك في قائمة متابعين المشهور لن يجدك ، نفس الشيء ينطبق اذا قام بالبحث بمتابعين شخص يتابعك بالتالي من الاستحالة أن يعرف احد من تتابع ومن يتابعك.\nhttps://ipastore.pages.dev/?app=instagram-Sparkle-com.burbn.instagram",
+        "minOSVersion": "15.0",
+        "telegramMessageId": 907,
+        "telegramChannel": "iKiraPlus",
+        "telegramPostURL": "https://t.me/iKiraPlus/907",
+        "sourceType": "external_link",
+        "externalLinks": [
+          "https://ipastore.pages.dev/?app=instagram-Sparkle-com.burbn.instagram"
+        ]
+      }
+    ]
+  },
+  {
     "name": "بيگرام Beegram b~8",
     "bundleIdentifier": "com.example.source.beegram.b.8",
     "developerName": "@appstar",
@@ -999,6 +1134,126 @@
         "sourceType": "external_link",
         "externalLinks": [
           "http://Appstar.store/"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "تم إضافة أداة SK داخل الموقع وتشمل نسخة اليوتيوب و الانستقرام وقريباً ستتوفر نسخة التيك توك والواتسا",
+    "bundleIdentifier": "com.example.source.sk",
+    "developerName": "@iKiraPlus",
+    "subtitle": "تم إضافة أداة SK داخل الموقع وتشمل نسخة اليوتيوب و الانستقرام وقريباً ستتوفر نسخة التيك توك والواتسا",
+    "localizedDescription": "تم إضافة أداة SK داخل الموقع وتشمل نسخة اليوتيوب و الانستقرام وقريباً ستتوفر نسخة التيك توك والواتساب\nhttps://ipastore.pages.dev/?app=SK-YouTube-com.google.ios.youtube\nhttps://ipastore.pages.dev/?app=SK-Instagram-com.burbn.instagram",
+    "versions": [
+      {
+        "version": "1.0",
+        "date": "2026-11-08",
+        "size": 0,
+        "downloadURL": "https://ipastore.pages.dev/?app=SK-YouTube-com.google.ios.youtube",
+        "localizedDescription": "تم إضافة أداة SK داخل الموقع وتشمل نسخة اليوتيوب و الانستقرام وقريباً ستتوفر نسخة التيك توك والواتساب\nhttps://ipastore.pages.dev/?app=SK-YouTube-com.google.ios.youtube\nhttps://ipastore.pages.dev/?app=SK-Instagram-com.burbn.instagram",
+        "minOSVersion": "15.0",
+        "telegramMessageId": 922,
+        "telegramChannel": "iKiraPlus",
+        "telegramPostURL": "https://t.me/iKiraPlus/922",
+        "sourceType": "external_link",
+        "externalLinks": [
+          "https://ipastore.pages.dev/?app=SK-YouTube-com.google.ios.youtube"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "تم إضافة ألعاب نينتندو سويتش للموقع والسورس.  https://ipastore.pages.dev",
+    "bundleIdentifier": "com.example.source.https.ipastore.pages.dev",
+    "developerName": "@iKiraPlus",
+    "subtitle": "تم إضافة ألعاب نينتندو سويتش للموقع والسورس.  https://ipastore.pages.dev",
+    "localizedDescription": "تم إضافة ألعاب نينتندو سويتش للموقع والسورس.  https://ipastore.pages.dev",
+    "versions": [
+      {
+        "version": "1.0",
+        "date": "2026-11-28",
+        "size": 0,
+        "downloadURL": "https://ipastore.pages.dev/",
+        "localizedDescription": "تم إضافة ألعاب نينتندو سويتش للموقع والسورس.  https://ipastore.pages.dev",
+        "minOSVersion": "15.0",
+        "telegramMessageId": 1028,
+        "telegramChannel": "iKiraPlus",
+        "telegramPostURL": "https://t.me/iKiraPlus/1028",
+        "sourceType": "external_link",
+        "externalLinks": [
+          "https://ipastore.pages.dev/"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "تم إضافة هاك ببجي النسخة العالمية GL والنسخة الكورية KR للموقع والسورس.",
+    "bundleIdentifier": "com.example.source.gl.kr",
+    "developerName": "@iKiraPlus",
+    "subtitle": "تم إضافة هاك ببجي النسخة العالمية GL والنسخة الكورية KR للموقع والسورس.",
+    "localizedDescription": "تم إضافة هاك ببجي النسخة العالمية GL والنسخة الكورية KR للموقع والسورس.\nhttps://ipastore.pages.dev/?app=Pubg-GL-Hack-com.tencent.ig\nhttps://ipastore.pages.dev/?app=Pubg-KR-Hack-com.pubg.krmobile",
+    "versions": [
+      {
+        "version": "1.0",
+        "date": "2026-11-21",
+        "size": 0,
+        "downloadURL": "https://ipastore.pages.dev/?app=Pubg-GL-Hack-com.tencent.ig",
+        "localizedDescription": "تم إضافة هاك ببجي النسخة العالمية GL والنسخة الكورية KR للموقع والسورس.\nhttps://ipastore.pages.dev/?app=Pubg-GL-Hack-com.tencent.ig\nhttps://ipastore.pages.dev/?app=Pubg-KR-Hack-com.pubg.krmobile",
+        "minOSVersion": "15.0",
+        "telegramMessageId": 997,
+        "telegramChannel": "iKiraPlus",
+        "telegramPostURL": "https://t.me/iKiraPlus/997",
+        "sourceType": "external_link",
+        "externalLinks": [
+          "https://ipastore.pages.dev/?app=Pubg-GL-Hack-com.tencent.ig"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "تم تحديث جميع روابط الدايلب والـTweak في الموقع يمكنكم الان التحميل والحقن بدون مشاكل.",
+    "bundleIdentifier": "com.example.source.tweak",
+    "developerName": "@iKiraPlus",
+    "subtitle": "تم تحديث جميع روابط الدايلب والـTweak في الموقع يمكنكم الان التحميل والحقن بدون مشاكل.",
+    "localizedDescription": "تم تحديث جميع روابط الدايلب والـTweak في الموقع يمكنكم الان التحميل والحقن بدون مشاكل.\nhttps://ipastore.pages.dev/dylib",
+    "versions": [
+      {
+        "version": "1.0",
+        "date": "2026-10-28",
+        "size": 0,
+        "downloadURL": "https://ipastore.pages.dev/dylib",
+        "localizedDescription": "تم تحديث جميع روابط الدايلب والـTweak في الموقع يمكنكم الان التحميل والحقن بدون مشاكل.\nhttps://ipastore.pages.dev/dylib",
+        "minOSVersion": "15.0",
+        "telegramMessageId": 837,
+        "telegramChannel": "iKiraPlus",
+        "telegramPostURL": "https://t.me/iKiraPlus/837",
+        "sourceType": "external_link",
+        "externalLinks": [
+          "https://ipastore.pages.dev/dylib"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "تم رفع لعبة GTA San Andreas نسخة محدثة.",
+    "bundleIdentifier": "com.example.source.gta.san.andreas",
+    "developerName": "@iKiraPlus",
+    "subtitle": "تم رفع لعبة GTA San Andreas نسخة محدثة.",
+    "localizedDescription": "تم رفع لعبة GTA San Andreas نسخة محدثة.\nhttps://ipastore.pages.dev/?app=GTA-SA-MOD-5-com.rockstargames.gta3sahd",
+    "versions": [
+      {
+        "version": "1.0",
+        "date": "2026-11-07",
+        "size": 0,
+        "downloadURL": "https://ipastore.pages.dev/?app=GTA-SA-MOD-5-com.rockstargames.gta3sahd",
+        "localizedDescription": "تم رفع لعبة GTA San Andreas نسخة محدثة.\nhttps://ipastore.pages.dev/?app=GTA-SA-MOD-5-com.rockstargames.gta3sahd",
+        "minOSVersion": "15.0",
+        "telegramMessageId": 920,
+        "telegramChannel": "iKiraPlus",
+        "telegramPostURL": "https://t.me/iKiraPlus/920",
+        "sourceType": "external_link",
+        "externalLinks": [
+          "https://ipastore.pages.dev/?app=GTA-SA-MOD-5-com.rockstargames.gta3sahd"
         ]
       }
     ]
@@ -1226,12 +1481,486 @@
     ]
   },
   {
-    "name": "جديدات",
-    "bundleIdentifier": "com.example.source.application",
+    "name": "ستاريو Stario",
+    "bundleIdentifier": "com.example.source.stario",
     "developerName": "@appstar",
-    "subtitle": "تزييف الموقع وتغييره على الايفون",
-    "localizedDescription": "جديدات\napps.apple.com/app/id6755925830\napps.apple.com/app/id6757658819\napps.apple.com/app/id6753883526\n@Appstar",
+    "subtitle": "ستاريو Stario",
+    "localizedDescription": "ستاريو Stario\nصار متاح على ابستور\napps.apple.com/app/id6818545916",
     "versions": [
+      {
+        "version": "1.0",
+        "date": "2026-10-14",
+        "size": 0,
+        "downloadURL": "http://apps.apple.com/app/id6818545916",
+        "localizedDescription": "ستاريو Stario\nصار متاح على ابستور\napps.apple.com/app/id6818545916",
+        "minOSVersion": "15.0",
+        "telegramMessageId": 2385,
+        "telegramChannel": "appstar",
+        "telegramPostURL": "https://t.me/appstar/2385",
+        "sourceType": "external_link",
+        "externalLinks": [
+          "http://apps.apple.com/app/id6818545916"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "سينمانا وتطبيقات بلس أخرى للايفون موقعة بشهادة مجانية مؤقتة.",
+    "bundleIdentifier": "com.example.source.application",
+    "developerName": "@iKiraPlus",
+    "subtitle": "تزييف الموقع وتغييره على الايفون",
+    "localizedDescription": "سينمانا وتطبيقات بلس أخرى للايفون موقعة بشهادة مجانية مؤقتة.\nhttps://ikiraplus.short.gy/free-apps\nالتطبيقات المتوفرة :\nسينمانا - سينما بوكس - واتساب كولد - تيلكرام بلس - هايتفي - ريوكرام - تيك توك بلس - يوتيوب بلس - ريمني - بيكس ارت - ايرموفي\nحل مشكلة \"مطور المؤسسة غير موثوق فيه",
+    "versions": [
+      {
+        "version": "1.0",
+        "date": "2026-10-19",
+        "size": 0,
+        "downloadURL": "https://ikiraplus.short.gy/free-apps",
+        "localizedDescription": "سينمانا وتطبيقات بلس أخرى للايفون موقعة بشهادة مجانية مؤقتة.\nhttps://ikiraplus.short.gy/free-apps\nالتطبيقات المتوفرة :\nسينمانا - سينما بوكس - واتساب كولد - تيلكرام بلس - هايتفي - ريوكرام - تيك توك بلس - يوتيوب بلس - ريمني - بيكس ارت - ايرموفي\nحل مشكلة \"مطور المؤسسة غير موثوق فيه",
+        "minOSVersion": "15.0",
+        "telegramMessageId": 742,
+        "telegramChannel": "iKiraPlus",
+        "telegramPostURL": "https://t.me/iKiraPlus/742",
+        "sourceType": "external_link",
+        "externalLinks": [
+          "https://ikiraplus.short.gy/free-apps"
+        ]
+      },
+      {
+        "version": "1.0",
+        "date": "2026-10-19",
+        "size": 0,
+        "downloadURL": "https://ipastore.pages.dev/",
+        "localizedDescription": "قمت بإضافة شهادة مجانية مؤقتة للموقع.\nhttps://ipastore.pages.dev\nحل مشكلة \" مطور المؤسسة غير موثوق به\nشرح بسيط لطريقة تثبيت تطبيق الشهادة وطريقة استعمالها حتى تثبتون اي تطبيق او لعبة تعجبكم\nhttps://youtube.com/shorts/-KKNyud3-PI",
+        "minOSVersion": "15.0",
+        "telegramMessageId": 741,
+        "telegramChannel": "iKiraPlus",
+        "telegramPostURL": "https://t.me/iKiraPlus/741",
+        "sourceType": "external_link",
+        "externalLinks": [
+          "https://ipastore.pages.dev/"
+        ]
+      },
+      {
+        "version": "1.0",
+        "date": "2026-10-15",
+        "size": 0,
+        "downloadURL": "https://ipastore.pages.dev/",
+        "localizedDescription": "تم إضافة وتحديث العديد من التطبيقات والألعاب والدايلب في الموقع والسورس.\nhttps://ipastore.pages.dev",
+        "minOSVersion": "15.0",
+        "telegramMessageId": 719,
+        "telegramChannel": "iKiraPlus",
+        "telegramPostURL": "https://t.me/iKiraPlus/719",
+        "sourceType": "external_link",
+        "externalLinks": [
+          "https://ipastore.pages.dev/"
+        ]
+      },
+      {
+        "version": "1.0",
+        "date": "2026-10-21",
+        "size": 0,
+        "downloadURL": "https://ipastore.pages.dev/",
+        "localizedDescription": "تم إضافة وتحديث العديد من التطبيقات والألعاب والدايلب في الموقع والسورس.\nhttps://ipastore.pages.dev\nالحصة الاكبر كانت للالعاب اليوم.",
+        "minOSVersion": "15.0",
+        "telegramMessageId": 756,
+        "telegramChannel": "iKiraPlus",
+        "telegramPostURL": "https://t.me/iKiraPlus/756",
+        "sourceType": "external_link",
+        "externalLinks": [
+          "https://ipastore.pages.dev/"
+        ]
+      },
+      {
+        "version": "1.0",
+        "date": "2026-10-20",
+        "size": 0,
+        "downloadURL": "https://ipastore.pages.dev/",
+        "localizedDescription": "تم إضافة وتحديث العديد من التطبيقات والألعاب والدايلب في الموقع والسورس.\nhttps://ipastore.pages.dev",
+        "minOSVersion": "15.0",
+        "telegramMessageId": 745,
+        "telegramChannel": "iKiraPlus",
+        "telegramPostURL": "https://t.me/iKiraPlus/745",
+        "sourceType": "external_link",
+        "externalLinks": [
+          "https://ipastore.pages.dev/"
+        ]
+      },
+      {
+        "version": "1.0",
+        "date": "2026-10-23",
+        "size": 0,
+        "downloadURL": "https://ipastore.pages.dev/",
+        "localizedDescription": "المزيد أيضاً من الألعاب.\nhttps://ipastore.pages.dev",
+        "minOSVersion": "15.0",
+        "telegramMessageId": 784,
+        "telegramChannel": "iKiraPlus",
+        "telegramPostURL": "https://t.me/iKiraPlus/784",
+        "sourceType": "external_link",
+        "externalLinks": [
+          "https://ipastore.pages.dev/"
+        ]
+      },
+      {
+        "version": "1.0",
+        "date": "2026-10-23",
+        "size": 0,
+        "downloadURL": "https://ipastore.pages.dev/",
+        "localizedDescription": "تم إضافة وتحديث العديد من التطبيقات والألعاب والدايلب في الموقع والسورس.\nhttps://ipastore.pages.dev\nالحصة الاكبر كانت للالعاب اليوم أيضاً\n🎮\n.",
+        "minOSVersion": "15.0",
+        "telegramMessageId": 774,
+        "telegramChannel": "iKiraPlus",
+        "telegramPostURL": "https://t.me/iKiraPlus/774",
+        "sourceType": "external_link",
+        "externalLinks": [
+          "https://ipastore.pages.dev/"
+        ]
+      },
+      {
+        "version": "1.0",
+        "date": "2026-10-26",
+        "size": 0,
+        "downloadURL": "https://ipastore.pages.dev/",
+        "localizedDescription": "تم تحديث جميع نسخ هاك ببجي داخل الموقع والسورس.\nhttps://ipastore.pages.dev",
+        "minOSVersion": "15.0",
+        "telegramMessageId": 812,
+        "telegramChannel": "iKiraPlus",
+        "telegramPostURL": "https://t.me/iKiraPlus/812",
+        "sourceType": "external_link",
+        "externalLinks": [
+          "https://ipastore.pages.dev/"
+        ]
+      },
+      {
+        "version": "1.0",
+        "date": "2026-10-25",
+        "size": 0,
+        "downloadURL": "https://ipastore.pages.dev/",
+        "localizedDescription": "تم إضافة وتحديث العديد من التطبيقات والألعاب والدايلب في الموقع والسورس.\nhttps://ipastore.pages.dev\nأبرز ما تم إضافته 3 نسخ هاك لعبة كود موبايل ، وغداً أن شاء الله سيتم تحديث كافة نسخ هاك ببجي والبلياردو.",
+        "minOSVersion": "15.0",
+        "telegramMessageId": 803,
+        "telegramChannel": "iKiraPlus",
+        "telegramPostURL": "https://t.me/iKiraPlus/803",
+        "sourceType": "external_link",
+        "externalLinks": [
+          "https://ipastore.pages.dev/"
+        ]
+      },
+      {
+        "version": "1.0",
+        "date": "2026-10-24",
+        "size": 0,
+        "downloadURL": "https://ipastore.pages.dev/",
+        "localizedDescription": "تم إضافة وتحديث العديد من التطبيقات والألعاب والدايلب في الموقع والسورس.\nhttps://ipastore.pages.dev",
+        "minOSVersion": "15.0",
+        "telegramMessageId": 791,
+        "telegramChannel": "iKiraPlus",
+        "telegramPostURL": "https://t.me/iKiraPlus/791",
+        "sourceType": "external_link",
+        "externalLinks": [
+          "https://ipastore.pages.dev/"
+        ]
+      },
+      {
+        "version": "1.0",
+        "date": "2026-10-27",
+        "size": 0,
+        "downloadURL": "https://ipastore.pages.dev/",
+        "localizedDescription": "تم إضافة وتحديث العديد من التطبيقات والألعاب والدايلب في الموقع والسورس.\nhttps://ipastore.pages.dev\nغداً أن شاء الله سيكون مخصص لتحديث وإضافة العديد من ملفات الدايلب والـTweak.",
+        "minOSVersion": "15.0",
+        "telegramMessageId": 827,
+        "telegramChannel": "iKiraPlus",
+        "telegramPostURL": "https://t.me/iKiraPlus/827",
+        "sourceType": "external_link",
+        "externalLinks": [
+          "https://ipastore.pages.dev/"
+        ]
+      },
+      {
+        "version": "1.0",
+        "date": "2026-10-26",
+        "size": 0,
+        "downloadURL": "https://ipastore.pages.dev/",
+        "localizedDescription": "تم إضافة وتحديث العديد من التطبيقات والألعاب والدايلب في الموقع والسورس.\nhttps://ipastore.pages.dev\nوجبة دسمة من الالعاب والتطبيقات تم اضافتها وتحديثها وايضاً تم اصلاح بعض الروابط المتوقفة.",
+        "minOSVersion": "15.0",
+        "telegramMessageId": 816,
+        "telegramChannel": "iKiraPlus",
+        "telegramPostURL": "https://t.me/iKiraPlus/816",
+        "sourceType": "external_link",
+        "externalLinks": [
+          "https://ipastore.pages.dev/"
+        ]
+      },
+      {
+        "version": "1.0",
+        "date": "2026-10-31",
+        "size": 0,
+        "downloadURL": "https://ipastore.pages.dev/?app=%D8%A8%D9%8A%D9%83%D8%B1%D8%A7%D9%85-com.burbn.instagram",
+        "localizedDescription": "بيكرام وميزات تحارب الفضول.\nمن الميزات الجميلة التي تمت إضافتها في تطبيق بيكرام هي اخفاء الاشخاص الذين تتابعهم والذين يتابعوك وبذلك انهى طموحات وامال الفضوليين والمتطفلين\n🙂\n.\nعلماً ان هذه الميزة حصرية في هذه النسخة وكانت سابقاً تتطلب جهد بين مراسلة دعم الشركة او الاعتماد على الثغرات لتفعيلها اما الان اصبحت مفتوحة للجميع.\nمن الميزات التي اعجبتني ايضاً ميزة البحث بداخل التعليقات يمكنك البحث عن كلمات معينة او عن اسم مستخدم او حتى القيام بعمليات الفرز وتستيطع تصدير كافة التعليقات بملف txt.\nhttps://ipastore.pages.dev/?app=بيكرام-com.burbn.instagram",
+        "minOSVersion": "15.0",
+        "telegramMessageId": 862,
+        "telegramChannel": "iKiraPlus",
+        "telegramPostURL": "https://t.me/iKiraPlus/862",
+        "sourceType": "external_link",
+        "externalLinks": [
+          "https://ipastore.pages.dev/?app=%D8%A8%D9%8A%D9%83%D8%B1%D8%A7%D9%85-com.burbn.instagram"
+        ]
+      },
+      {
+        "version": "1.0",
+        "date": "2026-10-29",
+        "size": 0,
+        "downloadURL": "https://ipastore.pages.dev/",
+        "localizedDescription": "تم إضافة وتحديث العديد من التطبيقات والألعاب والدايلب في الموقع والسورس.\nhttps://ipastore.pages.dev",
+        "minOSVersion": "15.0",
+        "telegramMessageId": 849,
+        "telegramChannel": "iKiraPlus",
+        "telegramPostURL": "https://t.me/iKiraPlus/849",
+        "sourceType": "external_link",
+        "externalLinks": [
+          "https://ipastore.pages.dev/"
+        ]
+      },
+      {
+        "version": "1.0",
+        "date": "2026-10-31",
+        "size": 0,
+        "downloadURL": "https://ipastore.pages.dev/",
+        "localizedDescription": "المزيد من إضافات وتحديثات الألعاب.\nhttps://ipastore.pages.dev",
+        "minOSVersion": "15.0",
+        "telegramMessageId": 874,
+        "telegramChannel": "iKiraPlus",
+        "telegramPostURL": "https://t.me/iKiraPlus/874",
+        "sourceType": "external_link",
+        "externalLinks": [
+          "https://ipastore.pages.dev/"
+        ]
+      },
+      {
+        "version": "1.0",
+        "date": "2026-10-31",
+        "size": 0,
+        "downloadURL": "https://ipastore.pages.dev/",
+        "localizedDescription": "تم إضافة وتحديث العديد من التطبيقات والألعاب والدايلب في الموقع والسورس.\nhttps://ipastore.pages.dev",
+        "minOSVersion": "15.0",
+        "telegramMessageId": 864,
+        "telegramChannel": "iKiraPlus",
+        "telegramPostURL": "https://t.me/iKiraPlus/864",
+        "sourceType": "external_link",
+        "externalLinks": [
+          "https://ipastore.pages.dev/"
+        ]
+      },
+      {
+        "version": "1.0",
+        "date": "2026-11-04",
+        "size": 0,
+        "downloadURL": "https://ipastore.pages.dev/",
+        "localizedDescription": "تم إضافة وتحديث العديد من التطبيقات والألعاب والدايلب في الموقع والسورس.\nhttps://ipastore.pages.dev\nتم رفع تحديث انستقرام IGFORMAT والذي بدورة أصبح يدعم ميزة إخفاء المتابعين بالكامل.",
+        "minOSVersion": "15.0",
+        "telegramMessageId": 895,
+        "telegramChannel": "iKiraPlus",
+        "telegramPostURL": "https://t.me/iKiraPlus/895",
+        "sourceType": "external_link",
+        "externalLinks": [
+          "https://ipastore.pages.dev/"
+        ]
+      },
+      {
+        "version": "1.0",
+        "date": "2026-11-02",
+        "size": 0,
+        "downloadURL": "https://ipastore.pages.dev/",
+        "localizedDescription": "تم إضافة وتحديث العديد من التطبيقات والألعاب والدايلب في الموقع والسورس.\nhttps://ipastore.pages.dev",
+        "minOSVersion": "15.0",
+        "telegramMessageId": 884,
+        "telegramChannel": "iKiraPlus",
+        "telegramPostURL": "https://t.me/iKiraPlus/884",
+        "sourceType": "external_link",
+        "externalLinks": [
+          "https://ipastore.pages.dev/"
+        ]
+      },
+      {
+        "version": "1.0",
+        "date": "2026-11-06",
+        "size": 0,
+        "downloadURL": "https://ipastore.pages.dev/",
+        "localizedDescription": "تم إضافة وتحديث العديد من التطبيقات والألعاب والدايلب في الموقع والسورس.\nhttps://ipastore.pages.dev",
+        "minOSVersion": "15.0",
+        "telegramMessageId": 910,
+        "telegramChannel": "iKiraPlus",
+        "telegramPostURL": "https://t.me/iKiraPlus/910",
+        "sourceType": "external_link",
+        "externalLinks": [
+          "https://ipastore.pages.dev/"
+        ]
+      },
+      {
+        "version": "1.0",
+        "date": "2026-11-06",
+        "size": 0,
+        "downloadURL": "https://ipastore.pages.dev/?app=%D8%B1%D9%8A%D9%83%D8%B1%D8%A7%D9%85-com.burbn.instagram",
+        "localizedDescription": "تطبيق ريكرام بتحديثه الجديد اصبح يدعم ميزة اخفاء المتابعين والاشخاص الذين تتابعهم بالكامل وايضاً يمنع ضهورك في حسابات الاخرين.\nhttps://ipastore.pages.dev/?app=ريكرام-com.burbn.instagram",
+        "minOSVersion": "15.0",
+        "telegramMessageId": 909,
+        "telegramChannel": "iKiraPlus",
+        "telegramPostURL": "https://t.me/iKiraPlus/909",
+        "sourceType": "external_link",
+        "externalLinks": [
+          "https://ipastore.pages.dev/?app=%D8%B1%D9%8A%D9%83%D8%B1%D8%A7%D9%85-com.burbn.instagram"
+        ]
+      },
+      {
+        "version": "1.0",
+        "date": "2026-11-10",
+        "size": 0,
+        "downloadURL": "https://ipastore.pages.dev/",
+        "localizedDescription": "تم إضافة وتحديث العديد من التطبيقات والألعاب والدايلب في الموقع والسورس.\nhttps://ipastore.pages.dev",
+        "minOSVersion": "15.0",
+        "telegramMessageId": 938,
+        "telegramChannel": "iKiraPlus",
+        "telegramPostURL": "https://t.me/iKiraPlus/938",
+        "sourceType": "external_link",
+        "externalLinks": [
+          "https://ipastore.pages.dev/"
+        ]
+      },
+      {
+        "version": "1.0",
+        "date": "2026-11-08",
+        "size": 0,
+        "downloadURL": "https://ipastore.pages.dev/",
+        "localizedDescription": "تم إضافة وتحديث العديد من التطبيقات والألعاب والدايلب في الموقع والسورس.\nhttps://ipastore.pages.dev",
+        "minOSVersion": "15.0",
+        "telegramMessageId": 925,
+        "telegramChannel": "iKiraPlus",
+        "telegramPostURL": "https://t.me/iKiraPlus/925",
+        "sourceType": "external_link",
+        "externalLinks": [
+          "https://ipastore.pages.dev/"
+        ]
+      },
+      {
+        "version": "1.0",
+        "date": "2026-11-11",
+        "size": 0,
+        "downloadURL": "https://ipastore.pages.dev/",
+        "localizedDescription": "تم إضافة وتحديث العديد من التطبيقات والألعاب والدايلب في الموقع والسورس.\nhttps://ipastore.pages.dev",
+        "minOSVersion": "15.0",
+        "telegramMessageId": 954,
+        "telegramChannel": "iKiraPlus",
+        "telegramPostURL": "https://t.me/iKiraPlus/954",
+        "sourceType": "external_link",
+        "externalLinks": [
+          "https://ipastore.pages.dev/"
+        ]
+      },
+      {
+        "version": "1.0",
+        "date": "2026-11-18",
+        "size": 0,
+        "downloadURL": "https://ikiraplus.short.gy/free-apps",
+        "localizedDescription": "سينمانا وتطبيقات بلس أخرى للايفون موقعة بشهادة مجانية مؤقتة.\nhttps://ikiraplus.short.gy/free-apps\nالتطبيقات المتوفرة :\nسينمانا - سينما بوكس - واتساب كولد - تيلكرام بلس - هايتفي - ريوكرام - تيك توك بلس - يوتيوب بلس - ريمني - بيكس ارت - موكس تيفي\nتم اضافة نسخة انستقرام بميزة اخفاء المتابعين وتيك توك البانر وتيليكرام void الافضل.\nحل مشكلة \"مطور المؤسسة غير موثوق فيه",
+        "minOSVersion": "15.0",
+        "telegramMessageId": 993,
+        "telegramChannel": "iKiraPlus",
+        "telegramPostURL": "https://t.me/iKiraPlus/993",
+        "sourceType": "external_link",
+        "externalLinks": [
+          "https://ikiraplus.short.gy/free-apps"
+        ]
+      },
+      {
+        "version": "1.0",
+        "date": "2026-11-18",
+        "size": 0,
+        "downloadURL": "https://ipastore.pages.dev/",
+        "localizedDescription": "قمت بإضافة شهادة مجانية مؤقتة للموقع.\nhttps://ipastore.pages.dev\nحل مشكلة \" مطور المؤسسة غير موثوق به\nشرح بسيط لطريقة تثبيت تطبيق الشهادة وطريقة استعمالها حتى تثبتون اي تطبيق او لعبة تعجبكم\nhttps://youtube.com/shorts/-KKNyud3-PI",
+        "minOSVersion": "15.0",
+        "telegramMessageId": 992,
+        "telegramChannel": "iKiraPlus",
+        "telegramPostURL": "https://t.me/iKiraPlus/992",
+        "sourceType": "external_link",
+        "externalLinks": [
+          "https://ipastore.pages.dev/"
+        ]
+      },
+      {
+        "version": "1.0",
+        "date": "2026-11-17",
+        "size": 0,
+        "downloadURL": "https://ipastore.pages.dev/",
+        "localizedDescription": "تم إضافة وتحديث العديد من التطبيقات والألعاب والدايلب في الموقع والسورس.\nhttps://ipastore.pages.dev",
+        "minOSVersion": "15.0",
+        "telegramMessageId": 979,
+        "telegramChannel": "iKiraPlus",
+        "telegramPostURL": "https://t.me/iKiraPlus/979",
+        "sourceType": "external_link",
+        "externalLinks": [
+          "https://ipastore.pages.dev/"
+        ]
+      },
+      {
+        "version": "1.0",
+        "date": "2026-11-27",
+        "size": 0,
+        "downloadURL": "https://ikiraplus.short.gy/free-apps",
+        "localizedDescription": "سينمانا وتطبيقات بلس أخرى للايفون موقعة بشهادة مجانية مؤقتة.\nhttps://ikiraplus.short.gy/free-apps\nالتطبيقات المتوفرة :\nسينمانا - سينما بوكس - واتساب كولد - تيلكرام بلس - هايتفي - ريوكرام - تيك توك بلس - يوتيوب بلس - ريمني - بيكس ارت - موكس تيفي\nحل مشكلة \"مطور المؤسسة غير موثوق فيه",
+        "minOSVersion": "15.0",
+        "telegramMessageId": 1026,
+        "telegramChannel": "iKiraPlus",
+        "telegramPostURL": "https://t.me/iKiraPlus/1026",
+        "sourceType": "external_link",
+        "externalLinks": [
+          "https://ikiraplus.short.gy/free-apps"
+        ]
+      },
+      {
+        "version": "1.0",
+        "date": "2026-11-27",
+        "size": 0,
+        "downloadURL": "https://ipastore.pages.dev/",
+        "localizedDescription": "قمت بإضافة شهادة مجانية مؤقتة للموقع.\nhttps://ipastore.pages.dev\nحل مشكلة \" مطور المؤسسة غير موثوق به\nشرح بسيط لطريقة تثبيت تطبيق الشهادة وطريقة استعمالها حتى تثبتون اي تطبيق او لعبة تعجبكم\nhttps://youtube.com/shorts/-KKNyud3-PI",
+        "minOSVersion": "15.0",
+        "telegramMessageId": 1025,
+        "telegramChannel": "iKiraPlus",
+        "telegramPostURL": "https://t.me/iKiraPlus/1025",
+        "sourceType": "external_link",
+        "externalLinks": [
+          "https://ipastore.pages.dev/"
+        ]
+      },
+      {
+        "version": "1.0",
+        "date": "2026-11-23",
+        "size": 0,
+        "downloadURL": "https://ipastore.pages.dev/",
+        "localizedDescription": "المزيد من ألعاب نينتندو سويتش للموقع والسورس.\nhttps://ipastore.pages.dev",
+        "minOSVersion": "15.0",
+        "telegramMessageId": 1012,
+        "telegramChannel": "iKiraPlus",
+        "telegramPostURL": "https://t.me/iKiraPlus/1012",
+        "sourceType": "external_link",
+        "externalLinks": [
+          "https://ipastore.pages.dev/"
+        ]
+      },
+      {
+        "version": "1.0",
+        "date": "2026-11-23",
+        "size": 0,
+        "downloadURL": "https://ipastore.pages.dev/",
+        "localizedDescription": "تم إضافة ألعاب نينتندو سويتش للموقع والسورس.\nhttps://ipastore.pages.dev",
+        "minOSVersion": "15.0",
+        "telegramMessageId": 1002,
+        "telegramChannel": "iKiraPlus",
+        "telegramPostURL": "https://t.me/iKiraPlus/1002",
+        "sourceType": "external_link",
+        "externalLinks": [
+          "https://ipastore.pages.dev/"
+        ]
+      },
       {
         "version": "1.0",
         "date": "2026-03-17",
@@ -1610,30 +2339,6 @@
     ]
   },
   {
-    "name": "ستاريو Stario",
-    "bundleIdentifier": "com.example.source.stario",
-    "developerName": "@appstar",
-    "subtitle": "ستاريو Stario",
-    "localizedDescription": "ستاريو Stario\nصار متاح على ابستور\napps.apple.com/app/id6818545916",
-    "versions": [
-      {
-        "version": "1.0",
-        "date": "2026-10-14",
-        "size": 0,
-        "downloadURL": "http://apps.apple.com/app/id6818545916",
-        "localizedDescription": "ستاريو Stario\nصار متاح على ابستور\napps.apple.com/app/id6818545916",
-        "minOSVersion": "15.0",
-        "telegramMessageId": 2385,
-        "telegramChannel": "appstar",
-        "telegramPostURL": "https://t.me/appstar/2385",
-        "sourceType": "external_link",
-        "externalLinks": [
-          "http://apps.apple.com/app/id6818545916"
-        ]
-      }
-    ]
-  },
-  {
     "name": "فاتي سكور Fati score",
     "bundleIdentifier": "com.example.source.fati.score",
     "developerName": "@appstar",
@@ -1653,6 +2358,30 @@
         "sourceType": "external_link",
         "externalLinks": [
           "http://apps.apple.com/app/id6810414411"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "قمت بنشر طريقة تشغيل لعبة GTA 5 على الآيفون عبر تطبيقي Muguet و GTA Port.",
+    "bundleIdentifier": "com.example.source.gta.5.muguet.gta.port",
+    "developerName": "@iKiraPlus",
+    "subtitle": "قمت بنشر طريقة تشغيل لعبة GTA 5 على الآيفون عبر تطبيقي Muguet و GTA Port.",
+    "localizedDescription": "قمت بنشر طريقة تشغيل لعبة GTA 5 على الآيفون عبر تطبيقي Muguet و GTA Port.\nالتطبيقين متوفرات داخل الموقع والسورس وأيضاً تم رفع رفع ملف لعبة GTA 5 بالكامل بحجم 20GB داخل الموقع برابط مباشر.\nhttps://dl.ikiraplus.workers.dev/dl/gta5-portable-20gb\nللفائدة : انصح بتحميل ملف اللعبة على الكمبيوتر وفك الضغط عنها ثم نقل فقط مجلدي Data و b إلى الآيفون كي توفر العديد من مساحة الجهاز.",
+    "versions": [
+      {
+        "version": "1.0",
+        "date": "2026-10-18",
+        "size": 0,
+        "downloadURL": "https://dl.ikiraplus.workers.dev/dl/gta5-portable-20gb",
+        "localizedDescription": "قمت بنشر طريقة تشغيل لعبة GTA 5 على الآيفون عبر تطبيقي Muguet و GTA Port.\nالتطبيقين متوفرات داخل الموقع والسورس وأيضاً تم رفع رفع ملف لعبة GTA 5 بالكامل بحجم 20GB داخل الموقع برابط مباشر.\nhttps://dl.ikiraplus.workers.dev/dl/gta5-portable-20gb\nللفائدة : انصح بتحميل ملف اللعبة على الكمبيوتر وفك الضغط عنها ثم نقل فقط مجلدي Data و b إلى الآيفون كي توفر العديد من مساحة الجهاز.",
+        "minOSVersion": "15.0",
+        "telegramMessageId": 737,
+        "telegramChannel": "iKiraPlus",
+        "telegramPostURL": "https://t.me/iKiraPlus/737",
+        "sourceType": "external_link",
+        "externalLinks": [
+          "https://dl.ikiraplus.workers.dev/dl/gta5-portable-20gb"
         ]
       }
     ]
@@ -1749,6 +2478,54 @@
         "sourceType": "external_link",
         "externalLinks": [
           "http://apps.apple.com/app/id1519099937"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "موقع ipastore يصل الى 2000 تطبيق ولعبة ودايلب تم رفعهم وتحديثهم بكل وحب وبشكل مجاني للجميع",
+    "bundleIdentifier": "com.example.source.ipastore.2000",
+    "developerName": "@iKiraPlus",
+    "subtitle": "موقع ipastore يصل الى 2000 تطبيق ولعبة ودايلب تم رفعهم وتحديثهم بكل وحب وبشكل مجاني للجميع",
+    "localizedDescription": "موقع ipastore يصل الى 2000 تطبيق ولعبة ودايلب تم رفعهم وتحديثهم بكل وحب وبشكل مجاني للجميع\n💖\n.\nhttps://ipastore.pages.dev",
+    "versions": [
+      {
+        "version": "1.0",
+        "date": "2026-10-28",
+        "size": 0,
+        "downloadURL": "https://ipastore.pages.dev/",
+        "localizedDescription": "موقع ipastore يصل الى 2000 تطبيق ولعبة ودايلب تم رفعهم وتحديثهم بكل وحب وبشكل مجاني للجميع\n💖\n.\nhttps://ipastore.pages.dev",
+        "minOSVersion": "15.0",
+        "telegramMessageId": 847,
+        "telegramChannel": "iKiraPlus",
+        "telegramPostURL": "https://t.me/iKiraPlus/847",
+        "sourceType": "external_link",
+        "externalLinks": [
+          "https://ipastore.pages.dev/"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "نسخة تيك توك جديدة InfiniTok !  صدرت قبل أيام قليلة نسخة تيك توك معدلة قمت برفعها في الموقع وفي المت",
+    "bundleIdentifier": "com.example.source.infinitok",
+    "developerName": "@iKiraPlus",
+    "subtitle": "نسخة تيك توك جديدة InfiniTok !  صدرت قبل أيام قليلة نسخة تيك توك معدلة قمت برفعها في الموقع وفي المت",
+    "localizedDescription": "نسخة تيك توك جديدة InfiniTok !  صدرت قبل أيام قليلة نسخة تيك توك معدلة قمت برفعها في الموقع وفي المتجر إلا اني قمت بحذفها بسرعة بناءاً على طلب المطور وذلك لغرض تجربتها حصراً من المطورين وأصحاب القنوات.  أبرز ما لفت انتباهي عن النسخة هي ميزة Streak Keeper الحفاظ…",
+    "versions": [
+      {
+        "version": "1.0",
+        "date": "2026-10-24",
+        "size": 0,
+        "downloadURL": "https://ipastore.pages.dev/?app=InfiniTok-com.zhiliaoapp.musically",
+        "localizedDescription": "نسخة تيك توك جديدة InfiniTok !  صدرت قبل أيام قليلة نسخة تيك توك معدلة قمت برفعها في الموقع وفي المتجر إلا اني قمت بحذفها بسرعة بناءاً على طلب المطور وذلك لغرض تجربتها حصراً من المطورين وأصحاب القنوات.  أبرز ما لفت انتباهي عن النسخة هي ميزة Streak Keeper الحفاظ…",
+        "minOSVersion": "15.0",
+        "telegramMessageId": 790,
+        "telegramChannel": "iKiraPlus",
+        "telegramPostURL": "https://t.me/iKiraPlus/790",
+        "sourceType": "external_link",
+        "externalLinks": [
+          "https://ipastore.pages.dev/?app=InfiniTok-com.zhiliaoapp.musically"
         ]
       }
     ]

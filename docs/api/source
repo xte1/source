@@ -1,10 +1,10 @@
 {
   "name": "Azawy",
   "identifier": "com.example.source",
-  "subtitle": "@appstar",
+  "subtitle": "@iKiraPlus",
   "description": "Public Telegram channel index. No Telegram account login and no IPA file storage in this repository.",
   "iconURL": "",
-  "storageChannelLink": "https://t.me/appstar",
+  "storageChannelLink": "https://t.me/iKiraPlus",
   "autoChannelDownload": true,
   "telegramLoginRequired": false
 }
