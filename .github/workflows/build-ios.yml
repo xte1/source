@@ -1,0 +1,35 @@
+name: Build IPA
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["ios/**"]
+jobs:
+  build:
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install XcodeGen
+        run: brew install xcodegen
+      - name: Generate project
+        working-directory: ios
+        run: xcodegen generate
+      - name: Build (unsigned)
+        working-directory: ios
+        run: |
+          set -euo pipefail
+          xcodebuild -project IPASource.xcodeproj -scheme IPASource \
+            -configuration Release -sdk iphoneos -derivedDataPath build \
+            CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" \
+            SWIFT_OPTIMIZATION_LEVEL=-O build
+          APP_PATH=$(find build -name "IPASource.app" -type d | head -n 1)
+          test -n "$APP_PATH"
+          test -f "$APP_PATH/IPASource"
+          mkdir -p Payload
+          cp -R "$APP_PATH" Payload/
+          zip -qr IPASource.ipa Payload
+          ls -lh IPASource.ipa
+      - uses: actions/upload-artifact@v4
+        with:
+          name: IPASource-ipa
+          path: ios/IPASource.ipa

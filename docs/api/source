@@ -1,0 +1,9 @@
+{
+  "name": "Azawy",
+  "identifier": "com.example.source",
+  "subtitle": "@ipaomtk",
+  "description": "Built on GitHub from https://t.me/ipaomtk (no server IPA storage)",
+  "iconURL": "",
+  "storageChannelLink": "https://t.me/ipaomtk",
+  "autoChannelDownload": true
+}

@@ -1,0 +1,70 @@
+name: Build IPA Source JSON
+
+on:
+  workflow_dispatch:
+    inputs:
+      channel:
+        description: "Telegram public channel username or link (e.g. https://t.me/channel)"
+        required: true
+        type: string
+      limit:
+        description: "Max IPA posts to scan"
+        required: false
+        default: "50"
+        type: string
+      source_name:
+        description: "Source name"
+        required: false
+        default: "Telegram IPA Source"
+        type: string
+      source_id:
+        description: "Source bundle identifier"
+        required: false
+        default: "com.example.source"
+        type: string
+
+permissions:
+  contents: write
+
+jobs:
+  build-source:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install httpx beautifulsoup4
+
+      - name: Fetch IPA metadata from Telegram channel (no IPA download to server)
+        env:
+          TG_CHANNEL: ${{ github.event.inputs.channel }}
+          SCAN_LIMIT: ${{ github.event.inputs.limit }}
+          SOURCE_NAME: ${{ github.event.inputs.source_name }}
+          SOURCE_ID: ${{ github.event.inputs.source_id }}
+        run: python3 scripts/generate_source.py
+
+      - name: Publish source.json and API endpoints to docs/
+        run: |
+          mkdir -p docs/api
+          touch docs/.nojekyll
+          cp output/source.json docs/source.json
+          cp output/apps.json docs/api/apps
+          cp output/source_info.json docs/api/source
+          echo '[]' > docs/api/jobs
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add docs/
+          if git diff --staged --quiet; then
+            echo "No changes to source.json"
+          else
+            git commit -m "Update source.json from Telegram channel"
+            git push
+          fi
