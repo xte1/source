@@ -1,9 +1,10 @@
 {
   "name": "Azawy",
   "identifier": "com.example.source",
-  "subtitle": "@ipaomtk",
-  "description": "Built on GitHub from https://t.me/ipaomtk (no server IPA storage)",
+  "subtitle": "@appstar",
+  "description": "Public Telegram channel index. No Telegram account login and no IPA file storage in this repository.",
   "iconURL": "",
-  "storageChannelLink": "https://t.me/ipaomtk",
-  "autoChannelDownload": true
+  "storageChannelLink": "https://t.me/appstar",
+  "autoChannelDownload": true,
+  "telegramLoginRequired": false
 }

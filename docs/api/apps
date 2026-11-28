@@ -49,20 +49,254 @@
     ]
   },
   {
-    "name": "VideoStar",
-    "bundleIdentifier": "com.example.source.videostar",
+    "name": "Aim",
+    "bundleIdentifier": "com.example.source.aim",
     "developerName": "@ipaomtk",
-    "subtitle": "VideoStar.ipa",
-    "localizedDescription": "new update video starPro\nios 15 - ios 27\n—————————————————\n📁\nFREE      |\n📲\niphone\n🔄\nV 15.2.1 |\n📥\n438.18 MB\n—————————————————\nHack Features\nPro Features Unlocked\n🟢\nRemove mobile provision On Esign Before installing.!\n—————————————————\n🟦\nAshteMobile\n🟦\nesign\n🟦\nksign\n—————————————————\nWebsite\n👇\nLink:-\nhttps://ashtemobile.site",
+    "subtitle": "Aim.ipa",
+    "localizedDescription": "Click with two fingers to open the menu or add your dylip",
     "versions": [
       {
         "version": "1.0",
         "date": "2026-11-28",
-        "size": 459486003,
-        "downloadURL": "https://t.me/ipaomtk/11960?embed=1&mode=tme&file=VideoStar.ipa",
-        "localizedDescription": "new update video starPro\nios 15 - ios 27\n—————————————————\n📁\nFREE      |\n📲\niphone\n🔄\nV 15.2.1 |\n📥\n438.18 MB\n—————————————————\nHack Features\nPro Features Unlocked\n🟢\nRemove mobile provision On Esign Before installing.!\n—————————————————\n🟦\nAshteMobile\n🟦\nesign\n🟦\nksign\n—————————————————\nWebsite\n👇\nLink:-\nhttps://ashtemobile.site",
+        "size": 518940262,
+        "downloadURL": "https://t.me/ipaomtk/9764?embed=1&mode=tme&file=Aim.ipa",
+        "localizedDescription": "Click with two fingers to open the menu or add your dylip",
         "minOSVersion": "15.0",
-        "telegramMessageId": 11960,
+        "telegramMessageId": 9764,
+        "telegramChannel": "ipaomtk"
+      }
+    ]
+  },
+  {
+    "name": "Alight Motion-IPAOMTK.COM",
+    "bundleIdentifier": "com.example.source.alight.motion.ipaomtk.com",
+    "developerName": "@ipaomtk",
+    "subtitle": "Alight Motion-IPAOMTK.COM.ipa",
+    "localizedDescription": "👑\nAlight Motion\nIPA\n📱\n⚙️\nFeatures\n🎆\n🌐\nVIP Unlock\n🕓\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🕹️\nChannel\nClick Here\n🔧\nIPA website\nClick Here\n🤖\nApk website\nClick Here",
+    "versions": [
+      {
+        "version": "1.0",
+        "date": "2026-11-28",
+        "size": 127192268,
+        "downloadURL": "https://t.me/ipaomtk/9428?embed=1&mode=tme&file=Alight%20Motion-IPAOMTK.COM.ipa",
+        "localizedDescription": "👑\nAlight Motion\nIPA\n📱\n⚙️\nFeatures\n🎆\n🌐\nVIP Unlock\n🕓\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🕹️\nChannel\nClick Here\n🔧\nIPA website\nClick Here\n🤖\nApk website\nClick Here",
+        "minOSVersion": "15.0",
+        "telegramMessageId": 9428,
+        "telegramChannel": "ipaomtk"
+      }
+    ]
+  },
+  {
+    "name": "apps.apple.com/app/id6771870086",
+    "bundleIdentifier": "com.example.source.apps.apple.com.app.id6771870086",
+    "developerName": "@appstar",
+    "subtitle": "apps.apple.com/app/id6771870086",
+    "localizedDescription": "apps.apple.com/app/id6771870086\nCode 1010",
+    "versions": [
+      {
+        "version": "1.0",
+        "date": "2026-06-16",
+        "size": 0,
+        "downloadURL": "http://apps.apple.com/app/id6771870086",
+        "localizedDescription": "apps.apple.com/app/id6771870086\nCode 1010",
+        "minOSVersion": "15.0",
+        "telegramMessageId": 2343,
+        "telegramChannel": "appstar",
+        "telegramPostURL": "https://t.me/appstar/2343",
+        "sourceType": "external_link",
+        "externalLinks": [
+          "http://apps.apple.com/app/id6771870086"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Bowmasters-IPAOMTK.com",
+    "bundleIdentifier": "com.example.source.bowmasters.ipaomtk.com",
+    "developerName": "@ipaomtk",
+    "subtitle": "Bowmasters-IPAOMTK.com_11.1.3_1776551787.ipa",
+    "localizedDescription": "",
+    "versions": [
+      {
+        "version": "11.1.3",
+        "date": "2026-11-28",
+        "size": 222193254,
+        "downloadURL": "https://t.me/ipaomtk/9907?embed=1&mode=tme&file=Bowmasters-IPAOMTK.com_11.1.3_1776551787.ipa",
+        "localizedDescription": "",
+        "minOSVersion": "15.0",
+        "telegramMessageId": 9907,
+        "telegramChannel": "ipaomtk"
+      }
+    ]
+  },
+  {
+    "name": "Car Parking IPAOMTK",
+    "bundleIdentifier": "com.example.source.car.parking.ipaomtk",
+    "developerName": "@ipaomtk",
+    "subtitle": "Car Parking IPAOMTK.ipa",
+    "localizedDescription": "",
+    "versions": [
+      {
+        "version": "1.0",
+        "date": "2026-11-28",
+        "size": 1932735283,
+        "downloadURL": "https://t.me/ipaomtk/9966?embed=1&mode=tme&file=Car%20Parking%20IPAOMTK.ipa",
+        "localizedDescription": "",
+        "minOSVersion": "15.0",
+        "telegramMessageId": 9966,
+        "telegramChannel": "ipaomtk"
+      }
+    ]
+  },
+  {
+    "name": "cinemanas.netlify.app",
+    "bundleIdentifier": "com.example.source.cinemanas.netlify.app",
+    "developerName": "@appstar",
+    "subtitle": "cinemanas.netlify.app",
+    "localizedDescription": "cinemanas.netlify.app",
+    "versions": [
+      {
+        "version": "1.0",
+        "date": "2026-06-18",
+        "size": 0,
+        "downloadURL": "http://cinemanas.netlify.app/",
+        "localizedDescription": "cinemanas.netlify.app",
+        "minOSVersion": "15.0",
+        "telegramMessageId": 2350,
+        "telegramChannel": "appstar",
+        "telegramPostURL": "https://t.me/appstar/2350",
+        "sourceType": "external_link",
+        "externalLinks": [
+          "http://cinemanas.netlify.app/"
+        ]
+      },
+      {
+        "version": "1.0",
+        "date": "2026-06-15",
+        "size": 0,
+        "downloadURL": "http://cinemanas.netlify.app/",
+        "localizedDescription": "cinemanas.netlify.app",
+        "minOSVersion": "15.0",
+        "telegramMessageId": 2340,
+        "telegramChannel": "appstar",
+        "telegramPostURL": "https://t.me/appstar/2340",
+        "sourceType": "external_link",
+        "externalLinks": [
+          "http://cinemanas.netlify.app/"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Critical Strike - [14.2017]",
+    "bundleIdentifier": "com.example.source.critical.strike.14.2017",
+    "developerName": "@ipaomtk",
+    "subtitle": "Critical Strike - [14.2017].ipa",
+    "localizedDescription": "🤔\nPremium pass unlocked\n🤔\nNo gravity\n🤔\nNo flash\n🤔\nFirerate\n🤔\nNo smoke\n🤔\nMax speed\n🤔\nOHK\n🤔\nHigh range\n🤔\nHigh Accurancy\n🤔\ninfinite Ammo\n🤔\nBots disabled\n🤔\nNo Fall Damage\n🤔\nNo Spread\n🤔\nNo Reload Time\n🤔\nNo Respawn Time\nBy:- URSA\nLink:-\nhttps://ipaomtk.com/critical-strike-cs/",
+    "versions": [
+      {
+        "version": "14.2017",
+        "date": "2026-11-28",
+        "size": 1610612736,
+        "downloadURL": "https://t.me/ipaomtk/8752?embed=1&mode=tme&file=Critical%20Strike%20-%20%5B14.2017%5D.ipa",
+        "localizedDescription": "🤔\nPremium pass unlocked\n🤔\nNo gravity\n🤔\nNo flash\n🤔\nFirerate\n🤔\nNo smoke\n🤔\nMax speed\n🤔\nOHK\n🤔\nHigh range\n🤔\nHigh Accurancy\n🤔\ninfinite Ammo\n🤔\nBots disabled\n🤔\nNo Fall Damage\n🤔\nNo Spread\n🤔\nNo Reload Time\n🤔\nNo Respawn Time\nBy:- URSA\nLink:-\nhttps://ipaomtk.com/critical-strike-cs/",
+        "minOSVersion": "15.0",
+        "telegramMessageId": 8752,
+        "telegramChannel": "ipaomtk"
+      }
+    ]
+  },
+  {
+    "name": "Critical Strike - [14.3005]",
+    "bundleIdentifier": "com.example.source.critical.strike.14.3005",
+    "developerName": "@ipaomtk",
+    "subtitle": "Critical Strike - [14.3005].ipa",
+    "localizedDescription": "🤔\nPremium pass unlocked\n🤔\nNo gravity\n🤔\nNo flash\n🤔\nFirerate\n🤔\nNo smoke\n🤔\nMax speed\n🤔\nOHK\n🤔\nHigh range\n🤔\nHigh Accurancy\n🤔\ninfinite Ammo\n🤔\nBots disabled\n🤔\nNo Fall Damage\n🤔\nNo Spread\n🤔\nNo Reload Time\n🤔\nNo Respawn Time\nBy:- URSA",
+    "versions": [
+      {
+        "version": "14.3005",
+        "date": "2026-11-28",
+        "size": 1825361100,
+        "downloadURL": "https://t.me/ipaomtk/8786?embed=1&mode=tme&file=Critical%20Strike%20-%20%5B14.3005%5D.ipa",
+        "localizedDescription": "🤔\nPremium pass unlocked\n🤔\nNo gravity\n🤔\nNo flash\n🤔\nFirerate\n🤔\nNo smoke\n🤔\nMax speed\n🤔\nOHK\n🤔\nHigh range\n🤔\nHigh Accurancy\n🤔\ninfinite Ammo\n🤔\nBots disabled\n🤔\nNo Fall Damage\n🤔\nNo Spread\n🤔\nNo Reload Time\n🤔\nNo Respawn Time\nBy:- URSA",
+        "minOSVersion": "15.0",
+        "telegramMessageId": 8786,
+        "telegramChannel": "ipaomtk"
+      }
+    ]
+  },
+  {
+    "name": "DomiNations - [13.1530.1530]",
+    "bundleIdentifier": "com.example.source.dominations.13.1530.1530",
+    "developerName": "@ipaomtk",
+    "subtitle": "DomiNations - [13.1530.1530].ipa",
+    "localizedDescription": "🤔\n0 Cost to Speed Up Training\n🤔\n0 Food Cost to Train Troops\n🤔\nFreeze Food/Oil/Gold\n🤔\nAll Achievements Unlocked\n🤔\n0 Food Cost to Upgrade Troops\n🤔\nNo Timer to Upgrade Troops\n🤔\n0 Food Cost to Train Spells\n🤔\n0 General Train Cost\n🤔\nNo General Train Cooldown\n🤔\n0 Food Cost to Build Wonder\n🤔\n0 Food Cost to Upgrade Tactics\n🤔\nNo Timer to Library Research\n🤔\nNo Timer to Upgrade Spells\n🤔\n0 Cost to Upgrade Buildings\n🤔\n0 Crowns cost for peace\nBy:- URSA\nWeb Link:-\nhttps://ipaomtk.com/dominations/",
+    "versions": [
+      {
+        "version": "13.1530.1530",
+        "date": "2026-11-28",
+        "size": 110310195,
+        "downloadURL": "https://t.me/ipaomtk/8754?embed=1&mode=tme&file=DomiNations%20-%20%5B13.1530.1530%5D.ipa",
+        "localizedDescription": "🤔\n0 Cost to Speed Up Training\n🤔\n0 Food Cost to Train Troops\n🤔\nFreeze Food/Oil/Gold\n🤔\nAll Achievements Unlocked\n🤔\n0 Food Cost to Upgrade Troops\n🤔\nNo Timer to Upgrade Troops\n🤔\n0 Food Cost to Train Spells\n🤔\n0 General Train Cost\n🤔\nNo General Train Cooldown\n🤔\n0 Food Cost to Build Wonder\n🤔\n0 Food Cost to Upgrade Tactics\n🤔\nNo Timer to Library Research\n🤔\nNo Timer to Upgrade Spells\n🤔\n0 Cost to Upgrade Buildings\n🤔\n0 Crowns cost for peace\nBy:- URSA\nWeb Link:-\nhttps://ipaomtk.com/dominations/",
+        "minOSVersion": "15.0",
+        "telegramMessageId": 8754,
+        "telegramChannel": "ipaomtk"
+      }
+    ]
+  },
+  {
+    "name": "Fitmeter Bike - GPS Cycling",
+    "bundleIdentifier": "com.example.source.fitmeter.bike.gps.cycling",
+    "developerName": "@ipaomtk",
+    "subtitle": "Fitmeter Bike - GPS Cycling_6.1_1772155511.ipa",
+    "localizedDescription": "💰\nAll those File is paid on AppStore\n💰",
+    "versions": [
+      {
+        "version": "6.1",
+        "date": "2026-11-28",
+        "size": 29464985,
+        "downloadURL": "https://t.me/ipaomtk/9417?embed=1&mode=tme&file=Fitmeter%20Bike%20-%20GPS%20Cycling_6.1_1772155511.ipa",
+        "localizedDescription": "💰\nAll those File is paid on AppStore\n💰",
+        "minOSVersion": "15.0",
+        "telegramMessageId": 9417,
+        "telegramChannel": "ipaomtk"
+      }
+    ]
+  },
+  {
+    "name": "FreeFire_Fixed_Injected",
+    "bundleIdentifier": "com.example.source.freefire.fixed.injected",
+    "developerName": "@ipaomtk",
+    "subtitle": "FreeFire_Fixed_Injected.ipa",
+    "localizedDescription": "To shaw menu need to tap with teo fingers two time in the screen\nCheck tutorial first\n👆",
+    "versions": [
+      {
+        "version": "1.0",
+        "date": "2026-11-28",
+        "size": 524812288,
+        "downloadURL": "https://t.me/ipaomtk/9792?embed=1&mode=tme&file=FreeFire_Fixed_Injected.ipa",
+        "localizedDescription": "To shaw menu need to tap with teo fingers two time in the screen\nCheck tutorial first\n👆",
+        "minOSVersion": "15.0",
+        "telegramMessageId": 9792,
+        "telegramChannel": "ipaomtk"
+      }
+    ]
+  },
+  {
+    "name": "Frost World [1.0.9]",
+    "bundleIdentifier": "com.example.source.frost.world.1.0.9",
+    "developerName": "@ipaomtk",
+    "subtitle": "Frost World [1.0.9].ipa",
+    "localizedDescription": "👑\nFrost World\nIPA\n📱\n⚙️\nFeatures\n🎆\n🌐\nDamage Multiplier\n🕓\n🌐\nDefence Multiplier\n🕓\n🌐\nGod Mode\n🕓\n🌐\nFreeze Everything\n🕓\n🌐\nTool Damage Multiplier\n🕓\n🌐\nSpeed Multiplier\n🕓\n🌐\nFreeze Temperature\n🕓\n🌐\nFree In-App Purchases\n🕓\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🕹️\nChannel A\nClick Here\n🕹️\nChannel B\nClick Here\n🤖\nApk website\nClick Here\n✒️\nBuy Certificates\nClick Here",
+    "versions": [
+      {
+        "version": "1.0.9",
+        "date": "2026-11-28",
+        "size": 506042777,
+        "downloadURL": "https://t.me/ipaomtk/8574?embed=1&mode=tme&file=Frost%20World%20%5B1.0.9%5D.ipa",
+        "localizedDescription": "👑\nFrost World\nIPA\n📱\n⚙️\nFeatures\n🎆\n🌐\nDamage Multiplier\n🕓\n🌐\nDefence Multiplier\n🕓\n🌐\nGod Mode\n🕓\n🌐\nFreeze Everything\n🕓\n🌐\nTool Damage Multiplier\n🕓\n🌐\nSpeed Multiplier\n🕓\n🌐\nFreeze Temperature\n🕓\n🌐\nFree In-App Purchases\n🕓\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🕹️\nChannel A\nClick Here\n🕹️\nChannel B\nClick Here\n🤖\nApk website\nClick Here\n✒️\nBuy Certificates\nClick Here",
+        "minOSVersion": "15.0",
+        "telegramMessageId": 8574,
         "telegramChannel": "ipaomtk"
       }
     ]
@@ -196,134 +430,20 @@
     ]
   },
   {
-    "name": "Muguet 8.8",
-    "bundleIdentifier": "com.example.source.muguet.8.8",
+    "name": "MadOut2 - [17.09]",
+    "bundleIdentifier": "com.example.source.madout2.17.09",
     "developerName": "@ipaomtk",
-    "subtitle": "Muguet 8.8.ipa",
-    "localizedDescription": "",
+    "subtitle": "MadOut2 - [17.09].ipa",
+    "localizedDescription": "🤔\nUNLIMITED AMMO\n🤔\nRAPIDFIRE\n🤔\nNO ADS\n🤔\nSTOP CAR TRAFFIC\n🤔\nSTOP HUMAN TRAFFIC\n🤔\nSTOP POLICE TRAFFIC\n🤔\nBOOST CAR SPEED",
     "versions": [
       {
-        "version": "8.8",
+        "version": "17.09",
         "date": "2026-11-28",
-        "size": 73819750,
-        "downloadURL": "https://t.me/ipaomtk/11779?embed=1&mode=tme&file=Muguet%208.8.ipa",
-        "localizedDescription": "",
+        "size": 1058432614,
+        "downloadURL": "https://t.me/ipaomtk/8787?embed=1&mode=tme&file=MadOut2%20-%20%5B17.09%5D.ipa",
+        "localizedDescription": "🤔\nUNLIMITED AMMO\n🤔\nRAPIDFIRE\n🤔\nNO ADS\n🤔\nSTOP CAR TRAFFIC\n🤔\nSTOP HUMAN TRAFFIC\n🤔\nSTOP POLICE TRAFFIC\n🤔\nBOOST CAR SPEED",
         "minOSVersion": "15.0",
-        "telegramMessageId": 11779,
-        "telegramChannel": "ipaomtk"
-      }
-    ]
-  },
-  {
-    "name": "XOLIYAROV VIP TW 4.6",
-    "bundleIdentifier": "com.example.source.xoliyarov.vip.tw.4.6",
-    "developerName": "@ipaomtk",
-    "subtitle": "XOLIYAROV VIP TW 4.6.ipa",
-    "localizedDescription": "XOLIYAROV VIP TW\n💠\nFREE KEY unlimited  DAYS & DEVICES\n💠\n🔑\n🔑\n🔑\nASADBEK-XOLIYAROV-YG494-FFR0O-53CB0-UELSE\nFEATURES\n💍\nESP\n💠\nAIM\n💠\nSKIN\n💠\nHIDE HACK\n💠\nFULL MEMORY\n💠",
-    "versions": [
-      {
-        "version": "4.6",
-        "date": "2026-11-28",
-        "size": 3758096384,
-        "downloadURL": "https://t.me/ipaomtk/11574?embed=1&mode=tme&file=XOLIYAROV%20VIP%20TW%204.6.ipa",
-        "localizedDescription": "XOLIYAROV VIP TW\n💠\nFREE KEY unlimited  DAYS & DEVICES\n💠\n🔑\n🔑\n🔑\nASADBEK-XOLIYAROV-YG494-FFR0O-53CB0-UELSE\nFEATURES\n💍\nESP\n💠\nAIM\n💠\nSKIN\n💠\nHIDE HACK\n💠\nFULL MEMORY\n💠",
-        "minOSVersion": "15.0",
-        "telegramMessageId": 11574,
-        "telegramChannel": "ipaomtk"
-      }
-    ]
-  },
-  {
-    "name": "royal-match-ipaomtk.com",
-    "bundleIdentifier": "com.example.source.royal.match.ipaomtk.com",
-    "developerName": "@ipaomtk",
-    "subtitle": "royal-match-ipaomtk.com.ipa",
-    "localizedDescription": "👑\nRoyal match\nIPA\n📱\n⚙️\nFeatures\n🎆\n🌐\nAll vip\nunlocked\n🕓\nIink\n:-\nhttps://ipaomtk.com/royal-match-ipa/\n🤩\nBuy Certificates\nWorking Esign/scarle\nt\nClick Here\n✒️\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🔧\nIPA website\nClick Here\n🕹️\nChannel\nClick Here\n🤩\nWhatsApp\nClick Here\n📱\nReddit\nClick Here\n📱\nX Page\nClick Here\n🤩\nYouTube\nClick Here",
-    "versions": [
-      {
-        "version": "1.0",
-        "date": "2026-11-28",
-        "size": 208247193,
-        "downloadURL": "https://t.me/ipaomtk/10146?embed=1&mode=tme&file=royal-match-ipaomtk.com.ipa",
-        "localizedDescription": "👑\nRoyal match\nIPA\n📱\n⚙️\nFeatures\n🎆\n🌐\nAll vip\nunlocked\n🕓\nIink\n:-\nhttps://ipaomtk.com/royal-match-ipa/\n🤩\nBuy Certificates\nWorking Esign/scarle\nt\nClick Here\n✒️\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🔧\nIPA website\nClick Here\n🕹️\nChannel\nClick Here\n🤩\nWhatsApp\nClick Here\n📱\nReddit\nClick Here\n📱\nX Page\nClick Here\n🤩\nYouTube\nClick Here",
-        "minOSVersion": "15.0",
-        "telegramMessageId": 10146,
-        "telegramChannel": "ipaomtk"
-      }
-    ]
-  },
-  {
-    "name": "Osign",
-    "bundleIdentifier": "com.example.source.osign",
-    "developerName": "@ipaomtk",
-    "subtitle": "Osign_1.0.0_.ipa",
-    "localizedDescription": "New App Osign\n💎\n💎\nThis app is number 1# on the hole community\n-Paid apps\n✅\n-paid sources\n✅\n-ipa installer\n✅\nWorks iOS 14 to 26\n✅\n⚠️\nThis app is not free you need key to active it",
-    "versions": [
-      {
-        "version": "1.0.0",
-        "date": "2026-11-28",
-        "size": 23907532,
-        "downloadURL": "https://t.me/ipaomtk/10013?embed=1&mode=tme&file=Osign_1.0.0_.ipa",
-        "localizedDescription": "New App Osign\n💎\n💎\nThis app is number 1# on the hole community\n-Paid apps\n✅\n-paid sources\n✅\n-ipa installer\n✅\nWorks iOS 14 to 26\n✅\n⚠️\nThis app is not free you need key to active it",
-        "minOSVersion": "15.0",
-        "telegramMessageId": 10013,
-        "telegramChannel": "ipaomtk"
-      }
-    ]
-  },
-  {
-    "name": "Car Parking IPAOMTK",
-    "bundleIdentifier": "com.example.source.car.parking.ipaomtk",
-    "developerName": "@ipaomtk",
-    "subtitle": "Car Parking IPAOMTK.ipa",
-    "localizedDescription": "",
-    "versions": [
-      {
-        "version": "1.0",
-        "date": "2026-11-28",
-        "size": 1932735283,
-        "downloadURL": "https://t.me/ipaomtk/9966?embed=1&mode=tme&file=Car%20Parking%20IPAOMTK.ipa",
-        "localizedDescription": "",
-        "minOSVersion": "15.0",
-        "telegramMessageId": 9966,
-        "telegramChannel": "ipaomtk"
-      }
-    ]
-  },
-  {
-    "name": "Bowmasters-IPAOMTK.com",
-    "bundleIdentifier": "com.example.source.bowmasters.ipaomtk.com",
-    "developerName": "@ipaomtk",
-    "subtitle": "Bowmasters-IPAOMTK.com_11.1.3_1776551787.ipa",
-    "localizedDescription": "",
-    "versions": [
-      {
-        "version": "11.1.3",
-        "date": "2026-11-28",
-        "size": 222193254,
-        "downloadURL": "https://t.me/ipaomtk/9907?embed=1&mode=tme&file=Bowmasters-IPAOMTK.com_11.1.3_1776551787.ipa",
-        "localizedDescription": "",
-        "minOSVersion": "15.0",
-        "telegramMessageId": 9907,
-        "telegramChannel": "ipaomtk"
-      }
-    ]
-  },
-  {
-    "name": "SoundLab",
-    "bundleIdentifier": "com.example.source.soundlab",
-    "developerName": "@ipaomtk",
-    "subtitle": "SoundLab_2.9.2-IPAOMTK.COM.ipa",
-    "localizedDescription": "👑\nSoundLab\nIPA\n📱\n⚙️\nFeatures\n🎆\n🌐\nPro Unlocked\n🕓\n🤩\nBuy Certificates\nWorking Esign/scarle\nt\nClick Here\n✒️\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🔧\nIPA website\nClick Here\n🕹️\nChannel\nClick Here\n🤩\nWhatsApp\nClick Here\n📱\nReddit\nClick Here\n📱\nX Page\nClick Here\n🤩\nYouTube\nClick Here",
-    "versions": [
-      {
-        "version": "2.9.2",
-        "date": "2026-11-28",
-        "size": 128869990,
-        "downloadURL": "https://t.me/ipaomtk/9884?embed=1&mode=tme&file=SoundLab_2.9.2-IPAOMTK.COM.ipa",
-        "localizedDescription": "👑\nSoundLab\nIPA\n📱\n⚙️\nFeatures\n🎆\n🌐\nPro Unlocked\n🕓\n🤩\nBuy Certificates\nWorking Esign/scarle\nt\nClick Here\n✒️\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🔧\nIPA website\nClick Here\n🕹️\nChannel\nClick Here\n🤩\nWhatsApp\nClick Here\n📱\nReddit\nClick Here\n📱\nX Page\nClick Here\n🤩\nYouTube\nClick Here",
-        "minOSVersion": "15.0",
-        "telegramMessageId": 9884,
+        "telegramMessageId": 8787,
         "telegramChannel": "ipaomtk"
       }
     ]
@@ -348,96 +468,96 @@
     ]
   },
   {
-    "name": "FreeFire_Fixed_Injected",
-    "bundleIdentifier": "com.example.source.freefire.fixed.injected",
+    "name": "Muguet 8.8",
+    "bundleIdentifier": "com.example.source.muguet.8.8",
     "developerName": "@ipaomtk",
-    "subtitle": "FreeFire_Fixed_Injected.ipa",
-    "localizedDescription": "To shaw menu need to tap with teo fingers two time in the screen\nCheck tutorial first\n👆",
+    "subtitle": "Muguet 8.8.ipa",
+    "localizedDescription": "",
+    "versions": [
+      {
+        "version": "8.8",
+        "date": "2026-11-28",
+        "size": 73819750,
+        "downloadURL": "https://t.me/ipaomtk/11779?embed=1&mode=tme&file=Muguet%208.8.ipa",
+        "localizedDescription": "",
+        "minOSVersion": "15.0",
+        "telegramMessageId": 11779,
+        "telegramChannel": "ipaomtk"
+      }
+    ]
+  },
+  {
+    "name": "Osign",
+    "bundleIdentifier": "com.example.source.osign",
+    "developerName": "@ipaomtk",
+    "subtitle": "Osign_1.0.0_.ipa",
+    "localizedDescription": "New App Osign\n💎\n💎\nThis app is number 1# on the hole community\n-Paid apps\n✅\n-paid sources\n✅\n-ipa installer\n✅\nWorks iOS 14 to 26\n✅\n⚠️\nThis app is not free you need key to active it",
+    "versions": [
+      {
+        "version": "1.0.0",
+        "date": "2026-11-28",
+        "size": 23907532,
+        "downloadURL": "https://t.me/ipaomtk/10013?embed=1&mode=tme&file=Osign_1.0.0_.ipa",
+        "localizedDescription": "New App Osign\n💎\n💎\nThis app is number 1# on the hole community\n-Paid apps\n✅\n-paid sources\n✅\n-ipa installer\n✅\nWorks iOS 14 to 26\n✅\n⚠️\nThis app is not free you need key to active it",
+        "minOSVersion": "15.0",
+        "telegramMessageId": 10013,
+        "telegramChannel": "ipaomtk"
+      }
+    ]
+  },
+  {
+    "name": "Picsart Pro 28.9.4",
+    "bundleIdentifier": "com.example.source.picsart.pro.28.9.4",
+    "developerName": "@ipaomtk",
+    "subtitle": "Picsart Pro 28.9.4.ipa",
+    "localizedDescription": "🏹\nUnlocked\n✔️\n❗️\nAi not working\n❎",
+    "versions": [
+      {
+        "version": "28.9.4",
+        "date": "2026-11-28",
+        "size": 103913881,
+        "downloadURL": "https://t.me/ipaomtk/8725?embed=1&mode=tme&file=Picsart%20Pro%2028.9.4.ipa",
+        "localizedDescription": "🏹\nUnlocked\n✔️\n❗️\nAi not working\n❎",
+        "minOSVersion": "15.0",
+        "telegramMessageId": 8725,
+        "telegramChannel": "ipaomtk"
+      }
+    ]
+  },
+  {
+    "name": "royal-match-ipaomtk.com",
+    "bundleIdentifier": "com.example.source.royal.match.ipaomtk.com",
+    "developerName": "@ipaomtk",
+    "subtitle": "royal-match-ipaomtk.com.ipa",
+    "localizedDescription": "👑\nRoyal match\nIPA\n📱\n⚙️\nFeatures\n🎆\n🌐\nAll vip\nunlocked\n🕓\nIink\n:-\nhttps://ipaomtk.com/royal-match-ipa/\n🤩\nBuy Certificates\nWorking Esign/scarle\nt\nClick Here\n✒️\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🔧\nIPA website\nClick Here\n🕹️\nChannel\nClick Here\n🤩\nWhatsApp\nClick Here\n📱\nReddit\nClick Here\n📱\nX Page\nClick Here\n🤩\nYouTube\nClick Here",
     "versions": [
       {
         "version": "1.0",
         "date": "2026-11-28",
-        "size": 524812288,
-        "downloadURL": "https://t.me/ipaomtk/9792?embed=1&mode=tme&file=FreeFire_Fixed_Injected.ipa",
-        "localizedDescription": "To shaw menu need to tap with teo fingers two time in the screen\nCheck tutorial first\n👆",
+        "size": 208247193,
+        "downloadURL": "https://t.me/ipaomtk/10146?embed=1&mode=tme&file=royal-match-ipaomtk.com.ipa",
+        "localizedDescription": "👑\nRoyal match\nIPA\n📱\n⚙️\nFeatures\n🎆\n🌐\nAll vip\nunlocked\n🕓\nIink\n:-\nhttps://ipaomtk.com/royal-match-ipa/\n🤩\nBuy Certificates\nWorking Esign/scarle\nt\nClick Here\n✒️\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🔧\nIPA website\nClick Here\n🕹️\nChannel\nClick Here\n🤩\nWhatsApp\nClick Here\n📱\nReddit\nClick Here\n📱\nX Page\nClick Here\n🤩\nYouTube\nClick Here",
         "minOSVersion": "15.0",
-        "telegramMessageId": 9792,
+        "telegramMessageId": 10146,
         "telegramChannel": "ipaomtk"
       }
     ]
   },
   {
-    "name": "Aim",
-    "bundleIdentifier": "com.example.source.aim",
+    "name": "SoundLab",
+    "bundleIdentifier": "com.example.source.soundlab",
     "developerName": "@ipaomtk",
-    "subtitle": "Aim.ipa",
-    "localizedDescription": "Click with two fingers to open the menu or add your dylip",
+    "subtitle": "SoundLab_2.9.2-IPAOMTK.COM.ipa",
+    "localizedDescription": "👑\nSoundLab\nIPA\n📱\n⚙️\nFeatures\n🎆\n🌐\nPro Unlocked\n🕓\n🤩\nBuy Certificates\nWorking Esign/scarle\nt\nClick Here\n✒️\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🔧\nIPA website\nClick Here\n🕹️\nChannel\nClick Here\n🤩\nWhatsApp\nClick Here\n📱\nReddit\nClick Here\n📱\nX Page\nClick Here\n🤩\nYouTube\nClick Here",
     "versions": [
       {
-        "version": "1.0",
+        "version": "2.9.2",
         "date": "2026-11-28",
-        "size": 518940262,
-        "downloadURL": "https://t.me/ipaomtk/9764?embed=1&mode=tme&file=Aim.ipa",
-        "localizedDescription": "Click with two fingers to open the menu or add your dylip",
+        "size": 128869990,
+        "downloadURL": "https://t.me/ipaomtk/9884?embed=1&mode=tme&file=SoundLab_2.9.2-IPAOMTK.COM.ipa",
+        "localizedDescription": "👑\nSoundLab\nIPA\n📱\n⚙️\nFeatures\n🎆\n🌐\nPro Unlocked\n🕓\n🤩\nBuy Certificates\nWorking Esign/scarle\nt\nClick Here\n✒️\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🔧\nIPA website\nClick Here\n🕹️\nChannel\nClick Here\n🤩\nWhatsApp\nClick Here\n📱\nReddit\nClick Here\n📱\nX Page\nClick Here\n🤩\nYouTube\nClick Here",
         "minOSVersion": "15.0",
-        "telegramMessageId": 9764,
-        "telegramChannel": "ipaomtk"
-      }
-    ]
-  },
-  {
-    "name": "Fitmeter Bike - GPS Cycling",
-    "bundleIdentifier": "com.example.source.fitmeter.bike.gps.cycling",
-    "developerName": "@ipaomtk",
-    "subtitle": "Fitmeter Bike - GPS Cycling_6.1_1772155511.ipa",
-    "localizedDescription": "💰\nAll those File is paid on AppStore\n💰",
-    "versions": [
-      {
-        "version": "6.1",
-        "date": "2026-11-28",
-        "size": 29464985,
-        "downloadURL": "https://t.me/ipaomtk/9417?embed=1&mode=tme&file=Fitmeter%20Bike%20-%20GPS%20Cycling_6.1_1772155511.ipa",
-        "localizedDescription": "💰\nAll those File is paid on AppStore\n💰",
-        "minOSVersion": "15.0",
-        "telegramMessageId": 9417,
-        "telegramChannel": "ipaomtk"
-      }
-    ]
-  },
-  {
-    "name": "Temple Run 2: Endless Escape",
-    "bundleIdentifier": "com.example.source.temple.run.2.endless.escape",
-    "developerName": "@ipaomtk",
-    "subtitle": "Temple Run 2: Endless Escape_1.130.0_1772241182.ipa",
-    "localizedDescription": "👑\nTemple Run 2 IPA\n📱\n⚙️\nFeatures\n🎆\n🌐\n﻿﻿Infinite Coins (Spend some)\n🕓\n﻿﻿\n🌐\nInfinite Gems (Spend some)\n🕓\n﻿﻿\n🌐\nNo Ads\n🕓\n﻿﻿\n🌐\nX2 Coins\n🕓\n﻿﻿\n🌐\nUnlock All Characters\n🕓\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🕹️\nChannel\nClick Here\n🕹️\nChannel B\nClick Here\n🔧\nIPA website\nClick Here\n🔧\nIPA website\nB\nClick Here\n🤖\nApk website\nClick Here",
-    "versions": [
-      {
-        "version": "1.130.0",
-        "date": "2026-11-28",
-        "size": 149422080,
-        "downloadURL": "https://t.me/ipaomtk/9424?embed=1&mode=tme&file=Temple%20Run%202%3A%20Endless%20Escape_1.130.0_1772241182.ipa",
-        "localizedDescription": "👑\nTemple Run 2 IPA\n📱\n⚙️\nFeatures\n🎆\n🌐\n﻿﻿Infinite Coins (Spend some)\n🕓\n﻿﻿\n🌐\nInfinite Gems (Spend some)\n🕓\n﻿﻿\n🌐\nNo Ads\n🕓\n﻿﻿\n🌐\nX2 Coins\n🕓\n﻿﻿\n🌐\nUnlock All Characters\n🕓\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🕹️\nChannel\nClick Here\n🕹️\nChannel B\nClick Here\n🔧\nIPA website\nClick Here\n🔧\nIPA website\nB\nClick Here\n🤖\nApk website\nClick Here",
-        "minOSVersion": "15.0",
-        "telegramMessageId": 9424,
-        "telegramChannel": "ipaomtk"
-      }
-    ]
-  },
-  {
-    "name": "Alight Motion-IPAOMTK.COM",
-    "bundleIdentifier": "com.example.source.alight.motion.ipaomtk.com",
-    "developerName": "@ipaomtk",
-    "subtitle": "Alight Motion-IPAOMTK.COM.ipa",
-    "localizedDescription": "👑\nAlight Motion\nIPA\n📱\n⚙️\nFeatures\n🎆\n🌐\nVIP Unlock\n🕓\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🕹️\nChannel\nClick Here\n🔧\nIPA website\nClick Here\n🤖\nApk website\nClick Here",
-    "versions": [
-      {
-        "version": "1.0",
-        "date": "2026-11-28",
-        "size": 127192268,
-        "downloadURL": "https://t.me/ipaomtk/9428?embed=1&mode=tme&file=Alight%20Motion-IPAOMTK.COM.ipa",
-        "localizedDescription": "👑\nAlight Motion\nIPA\n📱\n⚙️\nFeatures\n🎆\n🌐\nVIP Unlock\n🕓\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🕹️\nChannel\nClick Here\n🔧\nIPA website\nClick Here\n🤖\nApk website\nClick Here",
-        "minOSVersion": "15.0",
-        "telegramMessageId": 9428,
+        "telegramMessageId": 9884,
         "telegramChannel": "ipaomtk"
       }
     ]
@@ -462,30 +582,77 @@
     ]
   },
   {
-    "name": "📁Free fire",
-    "bundleIdentifier": "com.example.source.free.fire",
+    "name": "Subway Surf - [3.55.0]",
+    "bundleIdentifier": "com.example.source.subway.surf.3.55.0",
     "developerName": "@ipaomtk",
-    "subtitle": "📁Free fire _1.118.1_1767355276.ipa",
-    "localizedDescription": "👑\nFREE FIRE\nIPA\n📱\n😄\nTUTORIAL\nCLICK HERE\n⚙️\nFeatures\n🎆\n😄\nA lot\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🕹️\nChannel\nClick Here\n🕹️\nChannel B\nClick Here\n🔧\nIPA website\nClick Here\n🔧\nIPA website\nB\nClick Here\n🤖\nApk website\nClick Here",
+    "subtitle": "Subway Surf - [3.55.0].ipa",
+    "localizedDescription": "🤔\nUnlimited Keys\n[per game completion]\n🤔\nUnlimited Coins\n[per game completion]\n🤔\nGod Mode\n[Never Dies]\n🤔\nNo Obstacles\n[Never Trips]\n🤔\nHigh Jump\n🤔\nInfinite Jumps\n🤔\nDisable Gravity\n🤔\nInfinite XP\n🤔\nInfinite Booster\n🤔\nThe camera always follows the player\nBy:- URSA\nLink:-\nhttps://ipaomtk.com/subway-surfers/",
     "versions": [
       {
-        "version": "1.118.1",
+        "version": "3.55.0",
         "date": "2026-11-28",
-        "size": 533200896,
-        "downloadURL": "https://t.me/ipaomtk/9055?embed=1&mode=tme&file=%F0%9F%93%81Free%20fire%20_1.118.1_1767355276.ipa",
-        "localizedDescription": "👑\nFREE FIRE\nIPA\n📱\n😄\nTUTORIAL\nCLICK HERE\n⚙️\nFeatures\n🎆\n😄\nA lot\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🕹️\nChannel\nClick Here\n🕹️\nChannel B\nClick Here\n🔧\nIPA website\nClick Here\n🔧\nIPA website\nB\nClick Here\n🤖\nApk website\nClick Here",
+        "size": 196712857,
+        "downloadURL": "https://t.me/ipaomtk/8755?embed=1&mode=tme&file=Subway%20Surf%20-%20%5B3.55.0%5D.ipa",
+        "localizedDescription": "🤔\nUnlimited Keys\n[per game completion]\n🤔\nUnlimited Coins\n[per game completion]\n🤔\nGod Mode\n[Never Dies]\n🤔\nNo Obstacles\n[Never Trips]\n🤔\nHigh Jump\n🤔\nInfinite Jumps\n🤔\nDisable Gravity\n🤔\nInfinite XP\n🤔\nInfinite Booster\n🤔\nThe camera always follows the player\nBy:- URSA\nLink:-\nhttps://ipaomtk.com/subway-surfers/",
         "minOSVersion": "15.0",
-        "telegramMessageId": 9055,
+        "telegramMessageId": 8755,
         "telegramChannel": "ipaomtk"
-      },
+      }
+    ]
+  },
+  {
+    "name": "Survivor.io - [4.3.0]",
+    "bundleIdentifier": "com.example.source.survivor.io.4.3.0",
+    "developerName": "@ipaomtk",
+    "subtitle": "Survivor.io - [4.3.0].ipa",
+    "localizedDescription": "🤔\nGodmode\n🤔\nNo skills cooldown\n🤔\ninfinity magnite\n🤔\nIMultiply exp in match",
+    "versions": [
+      {
+        "version": "4.3.0",
+        "date": "2026-11-28",
+        "size": 689333862,
+        "downloadURL": "https://t.me/ipaomtk/8815?embed=1&mode=tme&file=Survivor.io%20-%20%5B4.3.0%5D.ipa",
+        "localizedDescription": "🤔\nGodmode\n🤔\nNo skills cooldown\n🤔\ninfinity magnite\n🤔\nIMultiply exp in match",
+        "minOSVersion": "15.0",
+        "telegramMessageId": 8815,
+        "telegramChannel": "ipaomtk"
+      }
+    ]
+  },
+  {
+    "name": "Temple Run 2: Endless Escape",
+    "bundleIdentifier": "com.example.source.temple.run.2.endless.escape",
+    "developerName": "@ipaomtk",
+    "subtitle": "Temple Run 2: Endless Escape_1.130.0_1772241182.ipa",
+    "localizedDescription": "👑\nTemple Run 2 IPA\n📱\n⚙️\nFeatures\n🎆\n🌐\n﻿﻿Infinite Coins (Spend some)\n🕓\n﻿﻿\n🌐\nInfinite Gems (Spend some)\n🕓\n﻿﻿\n🌐\nNo Ads\n🕓\n﻿﻿\n🌐\nX2 Coins\n🕓\n﻿﻿\n🌐\nUnlock All Characters\n🕓\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🕹️\nChannel\nClick Here\n🕹️\nChannel B\nClick Here\n🔧\nIPA website\nClick Here\n🔧\nIPA website\nB\nClick Here\n🤖\nApk website\nClick Here",
+    "versions": [
+      {
+        "version": "1.130.0",
+        "date": "2026-11-28",
+        "size": 149422080,
+        "downloadURL": "https://t.me/ipaomtk/9424?embed=1&mode=tme&file=Temple%20Run%202%3A%20Endless%20Escape_1.130.0_1772241182.ipa",
+        "localizedDescription": "👑\nTemple Run 2 IPA\n📱\n⚙️\nFeatures\n🎆\n🌐\n﻿﻿Infinite Coins (Spend some)\n🕓\n﻿﻿\n🌐\nInfinite Gems (Spend some)\n🕓\n﻿﻿\n🌐\nNo Ads\n🕓\n﻿﻿\n🌐\nX2 Coins\n🕓\n﻿﻿\n🌐\nUnlock All Characters\n🕓\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🕹️\nChannel\nClick Here\n🕹️\nChannel B\nClick Here\n🔧\nIPA website\nClick Here\n🔧\nIPA website\nB\nClick Here\n🤖\nApk website\nClick Here",
+        "minOSVersion": "15.0",
+        "telegramMessageId": 9424,
+        "telegramChannel": "ipaomtk"
+      }
+    ]
+  },
+  {
+    "name": "VideoStar",
+    "bundleIdentifier": "com.example.source.videostar",
+    "developerName": "@ipaomtk",
+    "subtitle": "VideoStar.ipa",
+    "localizedDescription": "new update video starPro\nios 15 - ios 27\n—————————————————\n📁\nFREE      |\n📲\niphone\n🔄\nV 15.2.1 |\n📥\n438.18 MB\n—————————————————\nHack Features\nPro Features Unlocked\n🟢\nRemove mobile provision On Esign Before installing.!\n—————————————————\n🟦\nAshteMobile\n🟦\nesign\n🟦\nksign\n—————————————————\nWebsite\n👇\nLink:-\nhttps://ashtemobile.site",
+    "versions": [
       {
         "version": "1.0",
         "date": "2026-11-28",
-        "size": 532152320,
-        "downloadURL": "https://t.me/ipaomtk/8325?embed=1&mode=tme&file=%F0%9F%93%81Free%20Fire.ipa",
-        "localizedDescription": "👑\nFREE FIRE\nIPA\n📱\n⚙️\nFeatures\n🎆\n🎚️\nAIM B*T\n🎚️\nESP AIM 360\n🎚️\nAIM180\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🕹️\nChannel\nClick Here\n🕹️\nChannel B\nClick Here\n🔧\nIPA website\nClick Here\n🔧\nIPA website\nB\nClick Here\n🤖\nApk website\nClick Here\n✒️\nBuy Certificates\nClick Here",
+        "size": 459486003,
+        "downloadURL": "https://t.me/ipaomtk/11960?embed=1&mode=tme&file=VideoStar.ipa",
+        "localizedDescription": "new update video starPro\nios 15 - ios 27\n—————————————————\n📁\nFREE      |\n📲\niphone\n🔄\nV 15.2.1 |\n📥\n438.18 MB\n—————————————————\nHack Features\nPro Features Unlocked\n🟢\nRemove mobile provision On Esign Before installing.!\n—————————————————\n🟦\nAshteMobile\n🟦\nesign\n🟦\nksign\n—————————————————\nWebsite\n👇\nLink:-\nhttps://ashtemobile.site",
         "minOSVersion": "15.0",
-        "telegramMessageId": 8325,
+        "telegramMessageId": 11960,
         "telegramChannel": "ipaomtk"
       }
     ]
@@ -530,191 +697,1169 @@
     ]
   },
   {
-    "name": "Survivor.io - [4.3.0]",
-    "bundleIdentifier": "com.example.source.survivor.io.4.3.0",
+    "name": "XOLIYAROV VIP TW 4.6",
+    "bundleIdentifier": "com.example.source.xoliyarov.vip.tw.4.6",
     "developerName": "@ipaomtk",
-    "subtitle": "Survivor.io - [4.3.0].ipa",
-    "localizedDescription": "🤔\nGodmode\n🤔\nNo skills cooldown\n🤔\ninfinity magnite\n🤔\nIMultiply exp in match",
+    "subtitle": "XOLIYAROV VIP TW 4.6.ipa",
+    "localizedDescription": "XOLIYAROV VIP TW\n💠\nFREE KEY unlimited  DAYS & DEVICES\n💠\n🔑\n🔑\n🔑\nASADBEK-XOLIYAROV-YG494-FFR0O-53CB0-UELSE\nFEATURES\n💍\nESP\n💠\nAIM\n💠\nSKIN\n💠\nHIDE HACK\n💠\nFULL MEMORY\n💠",
     "versions": [
       {
-        "version": "4.3.0",
+        "version": "4.6",
         "date": "2026-11-28",
-        "size": 689333862,
-        "downloadURL": "https://t.me/ipaomtk/8815?embed=1&mode=tme&file=Survivor.io%20-%20%5B4.3.0%5D.ipa",
-        "localizedDescription": "🤔\nGodmode\n🤔\nNo skills cooldown\n🤔\ninfinity magnite\n🤔\nIMultiply exp in match",
+        "size": 3758096384,
+        "downloadURL": "https://t.me/ipaomtk/11574?embed=1&mode=tme&file=XOLIYAROV%20VIP%20TW%204.6.ipa",
+        "localizedDescription": "XOLIYAROV VIP TW\n💠\nFREE KEY unlimited  DAYS & DEVICES\n💠\n🔑\n🔑\n🔑\nASADBEK-XOLIYAROV-YG494-FFR0O-53CB0-UELSE\nFEATURES\n💍\nESP\n💠\nAIM\n💠\nSKIN\n💠\nHIDE HACK\n💠\nFULL MEMORY\n💠",
         "minOSVersion": "15.0",
-        "telegramMessageId": 8815,
+        "telegramMessageId": 11574,
         "telegramChannel": "ipaomtk"
       }
     ]
   },
   {
-    "name": "Critical Strike - [14.3005]",
-    "bundleIdentifier": "com.example.source.critical.strike.14.3005",
-    "developerName": "@ipaomtk",
-    "subtitle": "Critical Strike - [14.3005].ipa",
-    "localizedDescription": "🤔\nPremium pass unlocked\n🤔\nNo gravity\n🤔\nNo flash\n🤔\nFirerate\n🤔\nNo smoke\n🤔\nMax speed\n🤔\nOHK\n🤔\nHigh range\n🤔\nHigh Accurancy\n🤔\ninfinite Ammo\n🤔\nBots disabled\n🤔\nNo Fall Damage\n🤔\nNo Spread\n🤔\nNo Reload Time\n🤔\nNo Respawn Time\nBy:- URSA",
-    "versions": [
-      {
-        "version": "14.3005",
-        "date": "2026-11-28",
-        "size": 1825361100,
-        "downloadURL": "https://t.me/ipaomtk/8786?embed=1&mode=tme&file=Critical%20Strike%20-%20%5B14.3005%5D.ipa",
-        "localizedDescription": "🤔\nPremium pass unlocked\n🤔\nNo gravity\n🤔\nNo flash\n🤔\nFirerate\n🤔\nNo smoke\n🤔\nMax speed\n🤔\nOHK\n🤔\nHigh range\n🤔\nHigh Accurancy\n🤔\ninfinite Ammo\n🤔\nBots disabled\n🤔\nNo Fall Damage\n🤔\nNo Spread\n🤔\nNo Reload Time\n🤔\nNo Respawn Time\nBy:- URSA",
-        "minOSVersion": "15.0",
-        "telegramMessageId": 8786,
-        "telegramChannel": "ipaomtk"
-      }
-    ]
-  },
-  {
-    "name": "MadOut2 - [17.09]",
-    "bundleIdentifier": "com.example.source.madout2.17.09",
-    "developerName": "@ipaomtk",
-    "subtitle": "MadOut2 - [17.09].ipa",
-    "localizedDescription": "🤔\nUNLIMITED AMMO\n🤔\nRAPIDFIRE\n🤔\nNO ADS\n🤔\nSTOP CAR TRAFFIC\n🤔\nSTOP HUMAN TRAFFIC\n🤔\nSTOP POLICE TRAFFIC\n🤔\nBOOST CAR SPEED",
-    "versions": [
-      {
-        "version": "17.09",
-        "date": "2026-11-28",
-        "size": 1058432614,
-        "downloadURL": "https://t.me/ipaomtk/8787?embed=1&mode=tme&file=MadOut2%20-%20%5B17.09%5D.ipa",
-        "localizedDescription": "🤔\nUNLIMITED AMMO\n🤔\nRAPIDFIRE\n🤔\nNO ADS\n🤔\nSTOP CAR TRAFFIC\n🤔\nSTOP HUMAN TRAFFIC\n🤔\nSTOP POLICE TRAFFIC\n🤔\nBOOST CAR SPEED",
-        "minOSVersion": "15.0",
-        "telegramMessageId": 8787,
-        "telegramChannel": "ipaomtk"
-      }
-    ]
-  },
-  {
-    "name": "Critical Strike - [14.2017]",
-    "bundleIdentifier": "com.example.source.critical.strike.14.2017",
-    "developerName": "@ipaomtk",
-    "subtitle": "Critical Strike - [14.2017].ipa",
-    "localizedDescription": "🤔\nPremium pass unlocked\n🤔\nNo gravity\n🤔\nNo flash\n🤔\nFirerate\n🤔\nNo smoke\n🤔\nMax speed\n🤔\nOHK\n🤔\nHigh range\n🤔\nHigh Accurancy\n🤔\ninfinite Ammo\n🤔\nBots disabled\n🤔\nNo Fall Damage\n🤔\nNo Spread\n🤔\nNo Reload Time\n🤔\nNo Respawn Time\nBy:- URSA\nLink:-\nhttps://ipaomtk.com/critical-strike-cs/",
-    "versions": [
-      {
-        "version": "14.2017",
-        "date": "2026-11-28",
-        "size": 1610612736,
-        "downloadURL": "https://t.me/ipaomtk/8752?embed=1&mode=tme&file=Critical%20Strike%20-%20%5B14.2017%5D.ipa",
-        "localizedDescription": "🤔\nPremium pass unlocked\n🤔\nNo gravity\n🤔\nNo flash\n🤔\nFirerate\n🤔\nNo smoke\n🤔\nMax speed\n🤔\nOHK\n🤔\nHigh range\n🤔\nHigh Accurancy\n🤔\ninfinite Ammo\n🤔\nBots disabled\n🤔\nNo Fall Damage\n🤔\nNo Spread\n🤔\nNo Reload Time\n🤔\nNo Respawn Time\nBy:- URSA\nLink:-\nhttps://ipaomtk.com/critical-strike-cs/",
-        "minOSVersion": "15.0",
-        "telegramMessageId": 8752,
-        "telegramChannel": "ipaomtk"
-      }
-    ]
-  },
-  {
-    "name": "DomiNations - [13.1530.1530]",
-    "bundleIdentifier": "com.example.source.dominations.13.1530.1530",
-    "developerName": "@ipaomtk",
-    "subtitle": "DomiNations - [13.1530.1530].ipa",
-    "localizedDescription": "🤔\n0 Cost to Speed Up Training\n🤔\n0 Food Cost to Train Troops\n🤔\nFreeze Food/Oil/Gold\n🤔\nAll Achievements Unlocked\n🤔\n0 Food Cost to Upgrade Troops\n🤔\nNo Timer to Upgrade Troops\n🤔\n0 Food Cost to Train Spells\n🤔\n0 General Train Cost\n🤔\nNo General Train Cooldown\n🤔\n0 Food Cost to Build Wonder\n🤔\n0 Food Cost to Upgrade Tactics\n🤔\nNo Timer to Library Research\n🤔\nNo Timer to Upgrade Spells\n🤔\n0 Cost to Upgrade Buildings\n🤔\n0 Crowns cost for peace\nBy:- URSA\nWeb Link:-\nhttps://ipaomtk.com/dominations/",
-    "versions": [
-      {
-        "version": "13.1530.1530",
-        "date": "2026-11-28",
-        "size": 110310195,
-        "downloadURL": "https://t.me/ipaomtk/8754?embed=1&mode=tme&file=DomiNations%20-%20%5B13.1530.1530%5D.ipa",
-        "localizedDescription": "🤔\n0 Cost to Speed Up Training\n🤔\n0 Food Cost to Train Troops\n🤔\nFreeze Food/Oil/Gold\n🤔\nAll Achievements Unlocked\n🤔\n0 Food Cost to Upgrade Troops\n🤔\nNo Timer to Upgrade Troops\n🤔\n0 Food Cost to Train Spells\n🤔\n0 General Train Cost\n🤔\nNo General Train Cooldown\n🤔\n0 Food Cost to Build Wonder\n🤔\n0 Food Cost to Upgrade Tactics\n🤔\nNo Timer to Library Research\n🤔\nNo Timer to Upgrade Spells\n🤔\n0 Cost to Upgrade Buildings\n🤔\n0 Crowns cost for peace\nBy:- URSA\nWeb Link:-\nhttps://ipaomtk.com/dominations/",
-        "minOSVersion": "15.0",
-        "telegramMessageId": 8754,
-        "telegramChannel": "ipaomtk"
-      }
-    ]
-  },
-  {
-    "name": "Subway Surf - [3.55.0]",
-    "bundleIdentifier": "com.example.source.subway.surf.3.55.0",
-    "developerName": "@ipaomtk",
-    "subtitle": "Subway Surf - [3.55.0].ipa",
-    "localizedDescription": "🤔\nUnlimited Keys\n[per game completion]\n🤔\nUnlimited Coins\n[per game completion]\n🤔\nGod Mode\n[Never Dies]\n🤔\nNo Obstacles\n[Never Trips]\n🤔\nHigh Jump\n🤔\nInfinite Jumps\n🤔\nDisable Gravity\n🤔\nInfinite XP\n🤔\nInfinite Booster\n🤔\nThe camera always follows the player\nBy:- URSA\nLink:-\nhttps://ipaomtk.com/subway-surfers/",
-    "versions": [
-      {
-        "version": "3.55.0",
-        "date": "2026-11-28",
-        "size": 196712857,
-        "downloadURL": "https://t.me/ipaomtk/8755?embed=1&mode=tme&file=Subway%20Surf%20-%20%5B3.55.0%5D.ipa",
-        "localizedDescription": "🤔\nUnlimited Keys\n[per game completion]\n🤔\nUnlimited Coins\n[per game completion]\n🤔\nGod Mode\n[Never Dies]\n🤔\nNo Obstacles\n[Never Trips]\n🤔\nHigh Jump\n🤔\nInfinite Jumps\n🤔\nDisable Gravity\n🤔\nInfinite XP\n🤔\nInfinite Booster\n🤔\nThe camera always follows the player\nBy:- URSA\nLink:-\nhttps://ipaomtk.com/subway-surfers/",
-        "minOSVersion": "15.0",
-        "telegramMessageId": 8755,
-        "telegramChannel": "ipaomtk"
-      }
-    ]
-  },
-  {
-    "name": "Picsart Pro 28.9.4",
-    "bundleIdentifier": "com.example.source.picsart.pro.28.9.4",
-    "developerName": "@ipaomtk",
-    "subtitle": "Picsart Pro 28.9.4.ipa",
-    "localizedDescription": "🏹\nUnlocked\n✔️\n❗️\nAi not working\n❎",
-    "versions": [
-      {
-        "version": "28.9.4",
-        "date": "2026-11-28",
-        "size": 103913881,
-        "downloadURL": "https://t.me/ipaomtk/8725?embed=1&mode=tme&file=Picsart%20Pro%2028.9.4.ipa",
-        "localizedDescription": "🏹\nUnlocked\n✔️\n❗️\nAi not working\n❎",
-        "minOSVersion": "15.0",
-        "telegramMessageId": 8725,
-        "telegramChannel": "ipaomtk"
-      }
-    ]
-  },
-  {
-    "name": "Frost World [1.0.9]",
-    "bundleIdentifier": "com.example.source.frost.world.1.0.9",
-    "developerName": "@ipaomtk",
-    "subtitle": "Frost World [1.0.9].ipa",
-    "localizedDescription": "👑\nFrost World\nIPA\n📱\n⚙️\nFeatures\n🎆\n🌐\nDamage Multiplier\n🕓\n🌐\nDefence Multiplier\n🕓\n🌐\nGod Mode\n🕓\n🌐\nFreeze Everything\n🕓\n🌐\nTool Damage Multiplier\n🕓\n🌐\nSpeed Multiplier\n🕓\n🌐\nFreeze Temperature\n🕓\n🌐\nFree In-App Purchases\n🕓\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🕹️\nChannel A\nClick Here\n🕹️\nChannel B\nClick Here\n🤖\nApk website\nClick Here\n✒️\nBuy Certificates\nClick Here",
-    "versions": [
-      {
-        "version": "1.0.9",
-        "date": "2026-11-28",
-        "size": 506042777,
-        "downloadURL": "https://t.me/ipaomtk/8574?embed=1&mode=tme&file=Frost%20World%20%5B1.0.9%5D.ipa",
-        "localizedDescription": "👑\nFrost World\nIPA\n📱\n⚙️\nFeatures\n🎆\n🌐\nDamage Multiplier\n🕓\n🌐\nDefence Multiplier\n🕓\n🌐\nGod Mode\n🕓\n🌐\nFreeze Everything\n🕓\n🌐\nTool Damage Multiplier\n🕓\n🌐\nSpeed Multiplier\n🕓\n🌐\nFreeze Temperature\n🕓\n🌐\nFree In-App Purchases\n🕓\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🕹️\nChannel A\nClick Here\n🕹️\nChannel B\nClick Here\n🤖\nApk website\nClick Here\n✒️\nBuy Certificates\nClick Here",
-        "minOSVersion": "15.0",
-        "telegramMessageId": 8574,
-        "telegramChannel": "ipaomtk"
-      }
-    ]
-  },
-  {
-    "name": "📁THÉ WALKING DEAD",
-    "bundleIdentifier": "com.example.source.th.walking.dead",
-    "developerName": "@ipaomtk",
-    "subtitle": "📁THÉ WALKING DEAD.ipa",
-    "localizedDescription": "👑\nTWD\n📱\n⚙️\nFeatures\n🎆\n🌐\nAll episodes are open.\n🕓\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🕹️\nChannel\nClick Here\n🕹️\nChannel B\nClick Here\n🔧\nIPA website\nClick Here\n🔧\nIPA website\nB\nClick Here\n🤖\nApk website\nClick Here\n✒️\nBuy Certificates\nClick Here",
+    "name": "آدگارد vpn",
+    "bundleIdentifier": "com.example.source.vpn",
+    "developerName": "@appstar",
+    "subtitle": "آدگارد vpn",
+    "localizedDescription": "آدگارد vpn\nصح انا من عشاق NordVPN لكن من ناحية الامان والخصوصية افضل ادكارد\n• استقرار ممتاز\n• تشفير بمستو عسكري\n• لا تتبع لا مشاركة بيانات\n• خصوصية عالية\n• صعب الكشف\n• خيار رائع لفتح الخدمات المحجوبة مثل تلكرام بشكل مجاني وآمن.\napps.apple.com/app/id1525373602\n@Appstar",
     "versions": [
       {
         "version": "1.0",
-        "date": "2026-11-28",
-        "size": 344247500,
-        "downloadURL": "https://t.me/ipaomtk/8536?embed=1&mode=tme&file=%F0%9F%93%81TH%C3%89%20WALKING%20DEAD.ipa",
-        "localizedDescription": "👑\nTWD\n📱\n⚙️\nFeatures\n🎆\n🌐\nAll episodes are open.\n🕓\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🕹️\nChannel\nClick Here\n🕹️\nChannel B\nClick Here\n🔧\nIPA website\nClick Here\n🔧\nIPA website\nB\nClick Here\n🤖\nApk website\nClick Here\n✒️\nBuy Certificates\nClick Here",
+        "date": "2026-04-09",
+        "size": 0,
+        "downloadURL": "http://apps.apple.com/app/id1525373602",
+        "localizedDescription": "آدگارد vpn\nصح انا من عشاق NordVPN لكن من ناحية الامان والخصوصية افضل ادكارد\n• استقرار ممتاز\n• تشفير بمستو عسكري\n• لا تتبع لا مشاركة بيانات\n• خصوصية عالية\n• صعب الكشف\n• خيار رائع لفتح الخدمات المحجوبة مثل تلكرام بشكل مجاني وآمن.\napps.apple.com/app/id1525373602\n@Appstar",
         "minOSVersion": "15.0",
-        "telegramMessageId": 8536,
+        "telegramMessageId": 2314,
+        "telegramChannel": "appstar",
+        "telegramPostURL": "https://t.me/appstar/2314",
+        "sourceType": "external_link",
+        "externalLinks": [
+          "http://apps.apple.com/app/id1525373602"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "الاصدار الجديد من Buzz",
+    "bundleIdentifier": "com.example.source.buzz",
+    "developerName": "@appstar",
+    "subtitle": "الاصدار الجديد من Buzz",
+    "localizedDescription": "الاصدار الجديد من Buzz\nالتطبيق الترفيهي الرائع لمشاهدة الاحداث الرياضية المباشرة\nاكتب 22455\napps.apple.com/app/id6779024508\n@Appstar",
+    "versions": [
+      {
+        "version": "1.0",
+        "date": "2026-06-29",
+        "size": 0,
+        "downloadURL": "http://apps.apple.com/app/id6779024508",
+        "localizedDescription": "الاصدار الجديد من Buzz\nالتطبيق الترفيهي الرائع لمشاهدة الاحداث الرياضية المباشرة\nاكتب 22455\napps.apple.com/app/id6779024508\n@Appstar",
+        "minOSVersion": "15.0",
+        "telegramMessageId": 2356,
+        "telegramChannel": "appstar",
+        "telegramPostURL": "https://t.me/appstar/2356",
+        "sourceType": "external_link",
+        "externalLinks": [
+          "http://apps.apple.com/app/id6779024508"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "الجديد xDL",
+    "bundleIdentifier": "com.example.source.xdl",
+    "developerName": "@appstar",
+    "subtitle": "الجديد xDL",
+    "localizedDescription": "الجديد xDL\nتطبيق رائع لتنزيل الوسائط من يوتيوب واغلب المنصات\nبجودات متعددة مع امكانية تنزيل الصوتيات\nيحتوي على مشغل رائع سهل وسريع الاستخدام\napps.apple.com/app/id6756843060\n@Appstar",
+    "versions": [
+      {
+        "version": "1.0",
+        "date": "2026-04-14",
+        "size": 0,
+        "downloadURL": "http://apps.apple.com/app/id6756843060",
+        "localizedDescription": "الجديد xDL\nتطبيق رائع لتنزيل الوسائط من يوتيوب واغلب المنصات\nبجودات متعددة مع امكانية تنزيل الصوتيات\nيحتوي على مشغل رائع سهل وسريع الاستخدام\napps.apple.com/app/id6756843060\n@Appstar",
+        "minOSVersion": "15.0",
+        "telegramMessageId": 2315,
+        "telegramChannel": "appstar",
+        "telegramPostURL": "https://t.me/appstar/2315",
+        "sourceType": "external_link",
+        "externalLinks": [
+          "http://apps.apple.com/app/id6756843060"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "الجديد من بيگرام Beegram",
+    "bundleIdentifier": "com.example.source.beegram",
+    "developerName": "@appstar",
+    "subtitle": "ما الجديد في Beegram 4.2.1",
+    "localizedDescription": "الجديد من بيگرام Beegram 1.1\n🐝\nتحديثات واصلاحات كثيرة مع المميزات :\n👻\nوضع الشبح (رسائل قصص بثوث).\n⬇️\nالتنزيل المفتوح لكل شي في انستكرام.\n👤\nاضهار المنشن المخفي.\n💬\nابقاء الرسائل المحذوفة\n⏲️\nتنزيل ورؤية الوسائط الموقتة بلا حدود.\n🎤\nرفع الرسائل الصوتية من الاستوديو.\n🗣\nتغيير الصوت بالذكاء الاصطناعي.\n👤\nتحليل الملف الشخصي.\n📄\nوضع النسخ (يوزر , تعليق , وصف).\n💬\nوضع الدردشة.\n📰\nوالكثير من المميزات الاخرى..\nbeegram.netlify.app\nتثبيت بدون توقف\n@Alibusut",
+    "versions": [
+      {
+        "version": "1.1",
+        "date": "2026-03-22",
+        "size": 0,
+        "downloadURL": "http://beegram.netlify.app/",
+        "localizedDescription": "الجديد من بيگرام Beegram 1.1\n🐝\nتحديثات واصلاحات كثيرة مع المميزات :\n👻\nوضع الشبح (رسائل قصص بثوث).\n⬇️\nالتنزيل المفتوح لكل شي في انستكرام.\n👤\nاضهار المنشن المخفي.\n💬\nابقاء الرسائل المحذوفة\n⏲️\nتنزيل ورؤية الوسائط الموقتة بلا حدود.\n🎤\nرفع الرسائل الصوتية من الاستوديو.\n🗣\nتغيير الصوت بالذكاء الاصطناعي.\n👤\nتحليل الملف الشخصي.\n📄\nوضع النسخ (يوزر , تعليق , وصف).\n💬\nوضع الدردشة.\n📰\nوالكثير من المميزات الاخرى..\nbeegram.netlify.app\nتثبيت بدون توقف\n@Alibusut",
+        "minOSVersion": "15.0",
+        "telegramMessageId": 2300,
+        "telegramChannel": "appstar",
+        "telegramPostURL": "https://t.me/appstar/2300",
+        "sourceType": "external_link",
+        "externalLinks": [
+          "http://beegram.netlify.app/"
+        ]
+      },
+      {
+        "version": "1.7",
+        "date": "2026-05-09",
+        "size": 0,
+        "downloadURL": "http://beegram.netlify.app/",
+        "localizedDescription": "تحديث بيگرام Beegram 1.7\n🐝\n📞\nتسجيل المكالمات.\n👍\nاصلاحات في نظام التاكيد.\n⬇️\nاصلاحات في نظام تنزيل صور البروفايل.\n👤\nاصلاح كراش التبديل بين الحسابات.\n#️⃣\nالتوافق مع احدث اصدار من انستكرام\n✨\nاصلاحات كثيرة هنا وهناك..\nbeegram.netlify.app\nالتطبيق متوفر على\nappstar.store\nوكملف على\n@ipastar\n@Alibusut",
+        "minOSVersion": "15.0",
+        "telegramMessageId": 2325,
+        "telegramChannel": "appstar",
+        "telegramPostURL": "https://t.me/appstar/2325",
+        "sourceType": "external_link",
+        "externalLinks": [
+          "http://beegram.netlify.app/"
+        ]
+      },
+      {
+        "version": "1.6",
+        "date": "2026-04-24",
+        "size": 0,
+        "downloadURL": "https://beegram.netlify.app/",
+        "localizedDescription": "Beegram 1.6\nhttps://beegram.netlify.app/",
+        "minOSVersion": "15.0",
+        "telegramMessageId": 2320,
+        "telegramChannel": "appstar",
+        "telegramPostURL": "https://t.me/appstar/2320",
+        "sourceType": "external_link",
+        "externalLinks": [
+          "https://beegram.netlify.app/"
+        ]
+      },
+      {
+        "version": "2.9.5",
+        "date": "2026-08-02",
+        "size": 0,
+        "downloadURL": "https://www.instagram.com/s/aGlnaGxpZ2h0OjE4MDM1MzYzNzUwNjgyODc0?story_media_id=3697091778449808885&amp;igsh=MXZ0NThuYzJudjFhag==",
+        "localizedDescription": "في Beegram 2.9.5\nبامكانك نشر الستوريات بصيغة Spin view\nبدون الحاجة لنظارات ميتا\n🕶\n\"\nمثال على ذلك\n\"\nالتطبيق متوفر على Appstar.store\n@Alibusut",
+        "minOSVersion": "15.0",
+        "telegramMessageId": 2366,
+        "telegramChannel": "appstar",
+        "telegramPostURL": "https://t.me/appstar/2366",
+        "sourceType": "external_link",
+        "externalLinks": [
+          "https://www.instagram.com/s/aGlnaGxpZ2h0OjE4MDM1MzYzNzUwNjgyODc0?story_media_id=3697091778449808885&amp;igsh=MXZ0NThuYzJudjFhag=="
+        ]
+      },
+      {
+        "version": "4.2.1",
+        "date": "2026-11-28",
+        "size": 0,
+        "downloadURL": "http://Starless.pro/",
+        "localizedDescription": "ما الجديد في Beegram 4.2.1\n🤖\nاوتوكرام (عالي المخاطر)\n• نظام التفاعل الالي الذي يوفر لك مشاهدة ستوريات من تتابعهم دفعة واحدة\n• مشاهدة عشرات الاف الستوريات يوميا لزيادة التفاعل.\n• مشاهدة ستوريات من هم قريبين عليك.\n• تحديد جنس المستهدفين (ذكور - اناث)\n📍\nمشاهدة حساب من قام بحظرك.\n👥\nارسال طلب اخفاء متابعين (ترقيعي).\n✨\nتحسينات واصلاحات هنا وهناك.\n#️⃣\nتوافق مع احدث اصدار من انستكرام\nمتاح على Appstar.store\nStarless.pro\n@Alibusut",
+        "minOSVersion": "15.0",
+        "telegramMessageId": 2398,
+        "telegramChannel": "appstar",
+        "telegramPostURL": "https://t.me/appstar/2398",
+        "sourceType": "external_link",
+        "externalLinks": [
+          "http://Starless.pro/"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "بيگرام Beegram b~8",
+    "bundleIdentifier": "com.example.source.beegram.b.8",
+    "developerName": "@appstar",
+    "subtitle": "بيگرام Beegram b~8",
+    "localizedDescription": "بيگرام Beegram b~8\n🐝\nقمت بالقليل من التحـسينات والاضافات :\nالليكويد كلاس (قسم التخصيص).\nوضع الدردشة (قسم التخصيص).\nhttps://beegram.netlify.app",
+    "versions": [
+      {
+        "version": "1.0",
+        "date": "2026-03-03",
+        "size": 0,
+        "downloadURL": "https://beegram.netlify.app/",
+        "localizedDescription": "بيگرام Beegram b~8\n🐝\nقمت بالقليل من التحـسينات والاضافات :\nالليكويد كلاس (قسم التخصيص).\nوضع الدردشة (قسم التخصيص).\nhttps://beegram.netlify.app",
+        "minOSVersion": "15.0",
+        "telegramMessageId": 2286,
+        "telegramChannel": "appstar",
+        "telegramPostURL": "https://t.me/appstar/2286",
+        "sourceType": "external_link",
+        "externalLinks": [
+          "https://beegram.netlify.app/"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "تخصيص التطبيق قبل التنزيل في Appstar",
+    "bundleIdentifier": "com.example.source.appstar",
+    "developerName": "@appstar",
+    "subtitle": "أهم التحديات على Appstar لهذا اليوم",
+    "localizedDescription": "تخصيص التطبيق قبل التنزيل في Appstar\n• التكرار لعدد غير محدود.\n• تغيير ايقونة التطبيق.\n• تغيير معرف واصدار التطبيق.\nAppstar.store",
+    "versions": [
+      {
+        "version": "1.0",
+        "date": "2026-04-04",
+        "size": 0,
+        "downloadURL": "http://Appstar.store/",
+        "localizedDescription": "تخصيص التطبيق قبل التنزيل في Appstar\n• التكرار لعدد غير محدود.\n• تغيير ايقونة التطبيق.\n• تغيير معرف واصدار التطبيق.\nAppstar.store",
+        "minOSVersion": "15.0",
+        "telegramMessageId": 2310,
+        "telegramChannel": "appstar",
+        "telegramPostURL": "https://t.me/appstar/2310",
+        "sourceType": "external_link",
+        "externalLinks": [
+          "http://Appstar.store/"
+        ]
+      },
+      {
+        "version": "1.0",
+        "date": "2026-03-29",
+        "size": 0,
+        "downloadURL": "http://Appstar.store/",
+        "localizedDescription": "التنزيل بالخلفية عند تفعيل وضع التنزيل داخل التطبيق في Appstar\nAppstar.store",
+        "minOSVersion": "15.0",
+        "telegramMessageId": 2306,
+        "telegramChannel": "appstar",
+        "telegramPostURL": "https://t.me/appstar/2306",
+        "sourceType": "external_link",
+        "externalLinks": [
+          "http://Appstar.store/"
+        ]
+      },
+      {
+        "version": "1.0",
+        "date": "2026-03-29",
+        "size": 0,
+        "downloadURL": "http://Appstar.store/",
+        "localizedDescription": "نظام التحديثات في اصدار Appstar الجديد\nAppstar.store",
+        "minOSVersion": "15.0",
+        "telegramMessageId": 2305,
+        "telegramChannel": "appstar",
+        "telegramPostURL": "https://t.me/appstar/2305",
+        "sourceType": "external_link",
+        "externalLinks": [
+          "http://Appstar.store/"
+        ]
+      },
+      {
+        "version": "1.0",
+        "date": "2026-06-06",
+        "size": 0,
+        "downloadURL": "http://Appstar.store/",
+        "localizedDescription": "اهم التحديثات على Appstar لهذا اليوم\nBeegram - Whatsapp Gold\nPhotoroom pro - picsart pro\nCaptions pro - chatsmith pro\nuYotube - Mojo pro\nPinterest - Adobeexpress pro\nRemini pro - I\n❤️\nPdf pro\nAlarmy pro - Andalusi pro\nAppstar.store",
+        "minOSVersion": "15.0",
+        "telegramMessageId": 2335,
+        "telegramChannel": "appstar",
+        "telegramPostURL": "https://t.me/appstar/2335",
+        "sourceType": "external_link",
+        "externalLinks": [
+          "http://Appstar.store/"
+        ]
+      },
+      {
+        "version": "1.0",
+        "date": "2026-07-03",
+        "size": 0,
+        "downloadURL": "http://Appstar.store/",
+        "localizedDescription": "أهم التحديات على Appstar لهذا اليوم\nBeegram\nWhatsapp Gold\nYoupro\nAppstar.store",
+        "minOSVersion": "15.0",
+        "telegramMessageId": 2359,
+        "telegramChannel": "appstar",
+        "telegramPostURL": "https://t.me/appstar/2359",
+        "sourceType": "external_link",
+        "externalLinks": [
+          "http://Appstar.store/"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "تليدارك Teledark",
+    "bundleIdentifier": "com.example.source.teledark",
+    "developerName": "@appstar",
+    "subtitle": "تليدارك Teledark",
+    "localizedDescription": "تليدارك Teledark\n👮‍♂\nالان بامكان الجميع تفعيل طلبات المراسلة في تلكرام\nاذهب لاعدادات الخصوصية وفعل الارشفة والكتم .\n🧮\nتم باصلاح ميزة تخطي عدد الحسابات.\n✈\nيمكنك نشر الوسائط من تلكرام كستوريات دون الحاجة للتنزيل في المعرض.\n📲\nاظهار الايدي (قناة - مجموعة - فرد).\n📱\nإخفاء الرقم من الاعدادات.\n#️⃣\nاصلاحات كثيرة هنا وهناك.\n💪\nالاصدار الاحدث 12.7\nالتطبيق متوفر على\nAppstar.store\n@Alibusut",
+    "versions": [
+      {
+        "version": "1.0",
+        "date": "2026-05-14",
+        "size": 0,
+        "downloadURL": "http://Appstar.store/",
+        "localizedDescription": "تليدارك Teledark\n👮‍♂\nالان بامكان الجميع تفعيل طلبات المراسلة في تلكرام\nاذهب لاعدادات الخصوصية وفعل الارشفة والكتم .\n🧮\nتم باصلاح ميزة تخطي عدد الحسابات.\n✈\nيمكنك نشر الوسائط من تلكرام كستوريات دون الحاجة للتنزيل في المعرض.\n📲\nاظهار الايدي (قناة - مجموعة - فرد).\n📱\nإخفاء الرقم من الاعدادات.\n#️⃣\nاصلاحات كثيرة هنا وهناك.\n💪\nالاصدار الاحدث 12.7\nالتطبيق متوفر على\nAppstar.store\n@Alibusut",
+        "minOSVersion": "15.0",
+        "telegramMessageId": 2326,
+        "telegramChannel": "appstar",
+        "telegramPostURL": "https://t.me/appstar/2326",
+        "sourceType": "external_link",
+        "externalLinks": [
+          "http://Appstar.store/"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "تيكدوگ TikDog b~1",
+    "bundleIdentifier": "com.example.source.tikdog.b.1",
+    "developerName": "@appstar",
+    "subtitle": "تيكدوگ TikDog b~1",
+    "localizedDescription": "تيكدوگ TikDog b~1\n⬇️\nتنزيل الفيديوات بدون علامة مائية.\n🛡\nبدون اعلانات.\n👻\nوضع الشبح في الرسائل والستوريات.\n💬\nابقاء الرسائل المحذوفة.\n📷\nتنزيل الستوريات.\n🎤\nرفع فويس من الاستوديو.\n🗣\nتغيير الصوت بالذكاء الاصطناعي.\n📄\nالنسخ (اسم - يوزر - بايو - وصف).\n⬇️\nتنزيل صور البروفايل.\nمتوفر على\nAppstar.store\nو\n@ipastar\nالچلب بنسخته الاولى وقد يحتوي على مشاكل او اخطاء.\n@Alibusut",
+    "versions": [
+      {
+        "version": "1.0",
+        "date": "2026-07-13",
+        "size": 0,
+        "downloadURL": "http://Appstar.store/",
+        "localizedDescription": "تيكدوگ TikDog b~1\n⬇️\nتنزيل الفيديوات بدون علامة مائية.\n🛡\nبدون اعلانات.\n👻\nوضع الشبح في الرسائل والستوريات.\n💬\nابقاء الرسائل المحذوفة.\n📷\nتنزيل الستوريات.\n🎤\nرفع فويس من الاستوديو.\n🗣\nتغيير الصوت بالذكاء الاصطناعي.\n📄\nالنسخ (اسم - يوزر - بايو - وصف).\n⬇️\nتنزيل صور البروفايل.\nمتوفر على\nAppstar.store\nو\n@ipastar\nالچلب بنسخته الاولى وقد يحتوي على مشاكل او اخطاء.\n@Alibusut",
+        "minOSVersion": "15.0",
+        "telegramMessageId": 2363,
+        "telegramChannel": "appstar",
+        "telegramPostURL": "https://t.me/appstar/2363",
+        "sourceType": "external_link",
+        "externalLinks": [
+          "http://Appstar.store/"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "جديد loktv",
+    "bundleIdentifier": "com.example.source.loktv",
+    "developerName": "@appstar",
+    "subtitle": "جديد LOKTV",
+    "localizedDescription": "جديد loktv\nالاصدار الجديد من Hitv\nالتطبيق الترفيهي الرائع الذي يظم مكتبة عملاقة من احدث الانتاجات الترفيهية\n• جودات متعددة.\n• ترجمة عربية.\n• امكانية التنزيل.\napps.apple.com/app/id6758333371\n@Appstar",
+    "versions": [
+      {
+        "version": "1.0",
+        "date": "2026-04-09",
+        "size": 0,
+        "downloadURL": "http://apps.apple.com/app/id6758333371",
+        "localizedDescription": "جديد loktv\nالاصدار الجديد من Hitv\nالتطبيق الترفيهي الرائع الذي يظم مكتبة عملاقة من احدث الانتاجات الترفيهية\n• جودات متعددة.\n• ترجمة عربية.\n• امكانية التنزيل.\napps.apple.com/app/id6758333371\n@Appstar",
+        "minOSVersion": "15.0",
+        "telegramMessageId": 2313,
+        "telegramChannel": "appstar",
+        "telegramPostURL": "https://t.me/appstar/2313",
+        "sourceType": "external_link",
+        "externalLinks": [
+          "http://apps.apple.com/app/id6758333371"
+        ]
+      },
+      {
+        "version": "1.0",
+        "date": "2026-05-16",
+        "size": 0,
+        "downloadURL": "http://Appstar.store/",
+        "localizedDescription": "جديد LOKTV  التطبيق الترفيهي الرائع الذي يحتوي على:\n🎞\n(دراما - تركي - اسوي - افلام - انمي)\n🅰\nترجمات متعددة ومن ضمنها العربية.\n💾\nجودات متعددة (360 - 1080)\n⬇️\nدعم التنزيل. التطبيق غير متوفر بالمتجر الامريكي متوافر على المتجر العراقي ودول اخرى.. apps.apple.c…",
+        "minOSVersion": "15.0",
+        "telegramMessageId": 2328,
+        "telegramChannel": "appstar",
+        "telegramPostURL": "https://t.me/appstar/2328",
+        "sourceType": "external_link",
+        "externalLinks": [
+          "http://Appstar.store/"
+        ]
+      },
+      {
+        "version": "1.0",
+        "date": "2026-05-16",
+        "size": 0,
+        "downloadURL": "http://apps.apple.com/app/id6759763144",
+        "localizedDescription": "جديد LOKTV\nالتطبيق الترفيهي الرائع الذي يحتوي على:\n🎞\n(دراما - تركي - اسوي - افلام - انمي)\n🅰\nترجمات متعددة ومن ضمنها العربية.\n💾\nجودات متعددة (360 - 1080)\n⬇️\nدعم التنزيل.\nالتطبيق غير متوفر بالمتجر الامريكي\nمتوافر على المتجر العراقي ودول اخرى..\napps.apple.com/app/id6759763144\n@Appstar",
+        "minOSVersion": "15.0",
+        "telegramMessageId": 2327,
+        "telegramChannel": "appstar",
+        "telegramPostURL": "https://t.me/appstar/2327",
+        "sourceType": "external_link",
+        "externalLinks": [
+          "http://apps.apple.com/app/id6759763144"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "جديد MoviaQuill",
+    "bundleIdentifier": "com.example.source.moviaquill",
+    "developerName": "@appstar",
+    "subtitle": "جديد MoviaQuill",
+    "localizedDescription": "جديد MoviaQuill\n•دراما تركية.\n•دراما اسيوية.\n•افلام.\n•مسلسلات.\n•ترجمات متعددة من ضمنها اللغة العربية.\n•امكانية التنزيل.\napps.apple.com/app/id6779175250\n@Appstar",
+    "versions": [
+      {
+        "version": "1.0",
+        "date": "2026-07-13",
+        "size": 0,
+        "downloadURL": "http://apps.apple.com/app/id6779175250",
+        "localizedDescription": "جديد MoviaQuill\n•دراما تركية.\n•دراما اسيوية.\n•افلام.\n•مسلسلات.\n•ترجمات متعددة من ضمنها اللغة العربية.\n•امكانية التنزيل.\napps.apple.com/app/id6779175250\n@Appstar",
+        "minOSVersion": "15.0",
+        "telegramMessageId": 2362,
+        "telegramChannel": "appstar",
+        "telegramPostURL": "https://t.me/appstar/2362",
+        "sourceType": "external_link",
+        "externalLinks": [
+          "http://apps.apple.com/app/id6779175250"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "جديد Vaco Tv",
+    "bundleIdentifier": "com.example.source.vaco.tv",
+    "developerName": "@appstar",
+    "subtitle": "جديد Vaco Tv",
+    "localizedDescription": "جديد Vaco Tv\nلمشاهدة الاحداث الرياضية المباشرة\nاكتب 22455\napps.apple.com/app/id6767442708\n@Appstar",
+    "versions": [
+      {
+        "version": "1.0",
+        "date": "2026-05-26",
+        "size": 0,
+        "downloadURL": "http://apps.apple.com/app/id6767442708",
+        "localizedDescription": "جديد Vaco Tv\nلمشاهدة الاحداث الرياضية المباشرة\nاكتب 22455\napps.apple.com/app/id6767442708\n@Appstar",
+        "minOSVersion": "15.0",
+        "telegramMessageId": 2331,
+        "telegramChannel": "appstar",
+        "telegramPostURL": "https://t.me/appstar/2331",
+        "sourceType": "external_link",
+        "externalLinks": [
+          "http://apps.apple.com/app/id6767442708"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "جديد Venced",
+    "bundleIdentifier": "com.example.source.venced",
+    "developerName": "@appstar",
+    "subtitle": "جديد Venced",
+    "localizedDescription": "جديد Venced\nشغل يوتيوب بدون اعلانات وبالخلفية مع ميزة Pip\napps.apple.com/app/id6773042646\n@Appstar",
+    "versions": [
+      {
+        "version": "1.0",
+        "date": "2026-07-05",
+        "size": 0,
+        "downloadURL": "http://apps.apple.com/app/id6773042646",
+        "localizedDescription": "جديد Venced\nشغل يوتيوب بدون اعلانات وبالخلفية مع ميزة Pip\napps.apple.com/app/id6773042646\n@Appstar",
+        "minOSVersion": "15.0",
+        "telegramMessageId": 2360,
+        "telegramChannel": "appstar",
+        "telegramPostURL": "https://t.me/appstar/2360",
+        "sourceType": "external_link",
+        "externalLinks": [
+          "http://apps.apple.com/app/id6773042646"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "جديد yacire player",
+    "bundleIdentifier": "com.example.source.yacire.player",
+    "developerName": "@appstar",
+    "subtitle": "جديد yacire player",
+    "localizedDescription": "جديد yacire player\nلمشاهدة الاحداث الرياضية المباشرة\nاكتب 0101 لتفعيل التطبيق\napps.apple.com/app/id6758957252\n@Appstar",
+    "versions": [
+      {
+        "version": "1.0",
+        "date": "2026-03-07",
+        "size": 0,
+        "downloadURL": "http://apps.apple.com/app/id6758957252",
+        "localizedDescription": "جديد yacire player\nلمشاهدة الاحداث الرياضية المباشرة\nاكتب 0101 لتفعيل التطبيق\napps.apple.com/app/id6758957252\n@Appstar",
+        "minOSVersion": "15.0",
+        "telegramMessageId": 2290,
+        "telegramChannel": "appstar",
+        "telegramPostURL": "https://t.me/appstar/2290",
+        "sourceType": "external_link",
+        "externalLinks": [
+          "http://apps.apple.com/app/id6758957252"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "جديد Yacyn tv",
+    "bundleIdentifier": "com.example.source.yacyn.tv",
+    "developerName": "@appstar",
+    "subtitle": "جديد Yacyn tv",
+    "localizedDescription": "جديد Yacyn tv\nلمشاهدة الاحداث الرياضية المباشرة\nيحتوي على قنوات كثيرة\napps.apple.com/app/id6760898478\n@Appstar",
+    "versions": [
+      {
+        "version": "1.0",
+        "date": "2026-05-01",
+        "size": 0,
+        "downloadURL": "http://apps.apple.com/app/id6760898478",
+        "localizedDescription": "جديد Yacyn tv\nلمشاهدة الاحداث الرياضية المباشرة\nيحتوي على قنوات كثيرة\napps.apple.com/app/id6760898478\n@Appstar",
+        "minOSVersion": "15.0",
+        "telegramMessageId": 2322,
+        "telegramChannel": "appstar",
+        "telegramPostURL": "https://t.me/appstar/2322",
+        "sourceType": "external_link",
+        "externalLinks": [
+          "http://apps.apple.com/app/id6760898478"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "جديد على Appstore",
+    "bundleIdentifier": "com.example.source.appstore",
+    "developerName": "@appstar",
+    "subtitle": "جديد على Appstore",
+    "localizedDescription": "جديد على Appstore\nلمشاهدة الأحداث الرياضية المباشرة\nBuzz pro\napps.apple.com/app/id6765780347\nDrama live\napps.apple.com/app/id6760979196\n@Appstar",
+    "versions": [
+      {
+        "version": "1.0",
+        "date": "2026-06-13",
+        "size": 0,
+        "downloadURL": "http://apps.apple.com/app/id6765780347",
+        "localizedDescription": "جديد على Appstore\nلمشاهدة الأحداث الرياضية المباشرة\nBuzz pro\napps.apple.com/app/id6765780347\nDrama live\napps.apple.com/app/id6760979196\n@Appstar",
+        "minOSVersion": "15.0",
+        "telegramMessageId": 2337,
+        "telegramChannel": "appstar",
+        "telegramPostURL": "https://t.me/appstar/2337",
+        "sourceType": "external_link",
+        "externalLinks": [
+          "http://apps.apple.com/app/id6765780347"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "جديدات",
+    "bundleIdentifier": "com.example.source.application",
+    "developerName": "@appstar",
+    "subtitle": "تزييف الموقع وتغييره على الايفون",
+    "localizedDescription": "جديدات\napps.apple.com/app/id6755925830\napps.apple.com/app/id6757658819\napps.apple.com/app/id6753883526\n@Appstar",
+    "versions": [
+      {
+        "version": "1.0",
+        "date": "2026-03-17",
+        "size": 0,
+        "downloadURL": "http://apps.apple.com/app/id6755925830",
+        "localizedDescription": "جديدات\napps.apple.com/app/id6755925830\napps.apple.com/app/id6757658819\napps.apple.com/app/id6753883526\n@Appstar",
+        "minOSVersion": "15.0",
+        "telegramMessageId": 2294,
+        "telegramChannel": "appstar",
+        "telegramPostURL": "https://t.me/appstar/2294",
+        "sourceType": "external_link",
+        "externalLinks": [
+          "http://apps.apple.com/app/id6755925830"
+        ]
+      },
+      {
+        "version": "1.0",
+        "date": "2026-03-07",
+        "size": 0,
+        "downloadURL": "http://apps.apple.com/app/id6759347847",
+        "localizedDescription": "جديد فيك ميل\nيمكنك انشاء ايميلات وهمية كثيرة في تطبيق واحد\napps.apple.com/app/id6759347847\n@Appstar",
+        "minOSVersion": "15.0",
+        "telegramMessageId": 2289,
+        "telegramChannel": "appstar",
+        "telegramPostURL": "https://t.me/appstar/2289",
+        "sourceType": "external_link",
+        "externalLinks": [
+          "http://apps.apple.com/app/id6759347847"
+        ]
+      },
+      {
+        "version": "1.0",
+        "date": "2026-03-03",
+        "size": 0,
+        "downloadURL": "https://bawa-app.netlify.app/",
+        "localizedDescription": "📡\nبـــاوع\n🩷\nسينمانا.\n🐝\nبيـكـرام\n.\n💬\nتيليدارك\nاضغط على اسم التطبيق للتثبيت التطبيقات موقعة بشهادة National Oilwell المؤقتة\nتثبيت بدون توقف\n@Appstar",
+        "minOSVersion": "15.0",
+        "telegramMessageId": 2287,
+        "telegramChannel": "appstar",
+        "telegramPostURL": "https://t.me/appstar/2287",
+        "sourceType": "external_link",
+        "externalLinks": [
+          "https://bawa-app.netlify.app/"
+        ]
+      },
+      {
+        "version": "1.0",
+        "date": "2026-02-25",
+        "size": 0,
+        "downloadURL": "https://bawa-app.netlify.app/",
+        "localizedDescription": "\"باوع\"\nhttps://bawa-app.netlify.app",
+        "minOSVersion": "15.0",
+        "telegramMessageId": 2283,
+        "telegramChannel": "appstar",
+        "telegramPostURL": "https://t.me/appstar/2283",
+        "sourceType": "external_link",
+        "externalLinks": [
+          "https://bawa-app.netlify.app/"
+        ]
+      },
+      {
+        "version": "1.0",
+        "date": "2026-02-21",
+        "size": 0,
+        "downloadURL": "http://apps.apple.com/app/id6445832753",
+        "localizedDescription": "حكايات\nلمشاهدة المحتوى الترفيهي الرمضاني\napps.apple.com/app/id6445832753\n@appstar",
+        "minOSVersion": "15.0",
+        "telegramMessageId": 2282,
+        "telegramChannel": "appstar",
+        "telegramPostURL": "https://t.me/appstar/2282",
+        "sourceType": "external_link",
+        "externalLinks": [
+          "http://apps.apple.com/app/id6445832753"
+        ]
+      },
+      {
+        "version": "1.0",
+        "date": "2026-01-30",
+        "size": 0,
+        "downloadURL": "http://apps.apple.com/app/id6755628666",
+        "localizedDescription": "تينشي ستريم\nالبديل الرائع لانمي كلاود\nترجمة عربية سيرفرات متعددة . مصادر كثيرة للانمي . جودة ممتازة\napps.apple.com/app/id6755628666\n@Appstar",
+        "minOSVersion": "15.0",
+        "telegramMessageId": 2276,
+        "telegramChannel": "appstar",
+        "telegramPostURL": "https://t.me/appstar/2276",
+        "sourceType": "external_link",
+        "externalLinks": [
+          "http://apps.apple.com/app/id6755628666"
+        ]
+      },
+      {
+        "version": "1.0",
+        "date": "2026-04-14",
+        "size": 0,
+        "downloadURL": "http://apps.apple.com/us/app/xchat/id6760873038",
+        "localizedDescription": "قريبا\nماسنجر للاكس (تويتر سابقا)\napps.apple.com/us/app/xchat/id6760873038\nمتوقع نزوله في 17 نيسان\n@Appstar",
+        "minOSVersion": "15.0",
+        "telegramMessageId": 2316,
+        "telegramChannel": "appstar",
+        "telegramPostURL": "https://t.me/appstar/2316",
+        "sourceType": "external_link",
+        "externalLinks": [
+          "http://apps.apple.com/us/app/xchat/id6760873038"
+        ]
+      },
+      {
+        "version": "1.0",
+        "date": "2026-04-03",
+        "size": 0,
+        "downloadURL": "http://apps.apple.com/app/id1437005085",
+        "localizedDescription": "اذا واجهت مشكلة بتلكرام\nاستخدم Vpn\nوافضل vpn اني استخدمه هو Proton كونه ينطيك اتصال مجاني وحماية عالية وبدون اعلانات وكفائة ممتازة\napps.apple.com/app/id1437005085\n@Appstar",
+        "minOSVersion": "15.0",
+        "telegramMessageId": 2309,
+        "telegramChannel": "appstar",
+        "telegramPostURL": "https://t.me/appstar/2309",
+        "sourceType": "external_link",
+        "externalLinks": [
+          "http://apps.apple.com/app/id1437005085"
+        ]
+      },
+      {
+        "version": "1.0",
+        "date": "2026-03-28",
+        "size": 0,
+        "downloadURL": "https://bawa-app.netlify.app/",
+        "localizedDescription": "📡\nبـــاوع\n🩷\nسينمانا.\n🐝\nبيـكـرام\n.\n💬\nتيليدارك\nاضغط على اسم التطبيق للتثبيت التطبيقات موقعة بشهادة\nXL AXIATA\nالمؤقتة\nتثبيت بدون توقف\n@Appstar",
+        "minOSVersion": "15.0",
+        "telegramMessageId": 2304,
+        "telegramChannel": "appstar",
+        "telegramPostURL": "https://t.me/appstar/2304",
+        "sourceType": "external_link",
+        "externalLinks": [
+          "https://bawa-app.netlify.app/"
+        ]
+      },
+      {
+        "version": "1.0",
+        "date": "2026-03-24",
+        "size": 0,
+        "downloadURL": "https://hoststar.top/",
+        "localizedDescription": "هنالك اصدار جديد قادم …\nhttps://hoststar.top/",
+        "minOSVersion": "15.0",
+        "telegramMessageId": 2301,
+        "telegramChannel": "appstar",
+        "telegramPostURL": "https://t.me/appstar/2301",
+        "sourceType": "external_link",
+        "externalLinks": [
+          "https://hoststar.top/"
+        ]
+      },
+      {
+        "version": "1.0",
+        "date": "2026-03-18",
+        "size": 0,
+        "downloadURL": "https://getcinemana.netlify.app/",
+        "localizedDescription": "سينمانا\nنفس الاصدار مع اصلاح مشاكل الاتصال\nhttps://getcinemana.netlify.app\nCinemana ipa file\n@Appstar",
+        "minOSVersion": "15.0",
+        "telegramMessageId": 2297,
+        "telegramChannel": "appstar",
+        "telegramPostURL": "https://t.me/appstar/2297",
+        "sourceType": "external_link",
+        "externalLinks": [
+          "https://getcinemana.netlify.app/"
+        ]
+      },
+      {
+        "version": "1.0",
+        "date": "2026-05-17",
+        "size": 0,
+        "downloadURL": "http://Appstar.store/",
+        "localizedDescription": "لا قيود مع السايدلود\n⭐️\nاهم المميزات في Appstar:\n⬇️\nالتطبيقات الخارجية بدون مشاكل.\n🔣\nمكتبة عملاقة من التطبيقات الرائعة.\n📦\nتكرار التطبيقات لعدد غير محدود.\n🖌\nتخصيص للتطبيقات قبل التثبيت.\n🪄\nامكانية حقن التعديلات مع التطبيقات.\n☁\nيحتوي على نظامين لتنزيل التطبيقات.\n📅\nالتحديثات المستمرة .\n✅\nحزمة فريدة من التطبيقات الرائعة.\n⬇️\nتنزيل التطبيقات من المصادر والمواقع.\nوهنالك الكثير لاكتشافة في Appstar.\nالاسعار (30000IQD - 30$).\nAppstar.store",
+        "minOSVersion": "15.0",
+        "telegramMessageId": 2329,
+        "telegramChannel": "appstar",
+        "telegramPostURL": "https://t.me/appstar/2329",
+        "sourceType": "external_link",
+        "externalLinks": [
+          "http://Appstar.store/"
+        ]
+      },
+      {
+        "version": "1.0",
+        "date": "2026-05-07",
+        "size": 0,
+        "downloadURL": "https://getcinemana.netlify.app/",
+        "localizedDescription": "🩷\nسينمانا.\n💬\nتيليدارك\n📞\nواتساب كولد\nاضغط على اسم التطبيق للتثبيت التطبيقات موقعة بشهادة Aramco المؤقتة\nتثبيت بدون توقف\n@Appstar",
+        "minOSVersion": "15.0",
+        "telegramMessageId": 2323,
+        "telegramChannel": "appstar",
+        "telegramPostURL": "https://t.me/appstar/2323",
+        "sourceType": "external_link",
+        "externalLinks": [
+          "https://getcinemana.netlify.app/"
+        ]
+      },
+      {
+        "version": "1.0",
+        "date": "2026-04-26",
+        "size": 0,
+        "downloadURL": "http://Appstar.store/",
+        "localizedDescription": "📞\nتسجيل المكالمات.\n📌\nتثبيت عدد لا محدود من الدردشات.\n🚪\nامكانية تسجيل الخروج.\n🧹\nالتنضيف اصلاح مشاكل الارسال.\n👻\nتحسينات في وضع الشبح.\n📢\nتمييز الرسائل الجماعية.\n✅\nاصلاحات كثيرة هنا وهناك.\n🔄\nالتوافق مع احدث اصدار من واتساب.\n📞\nهذه الاصلاحات والمميزات الجديدة في اصدار واتساب گولد 1.9. التطبيق متوفر على\nAppstar.store\n@Alibusut",
+        "minOSVersion": "15.0",
+        "telegramMessageId": 2321,
+        "telegramChannel": "appstar",
+        "telegramPostURL": "https://t.me/appstar/2321",
+        "sourceType": "external_link",
+        "externalLinks": [
+          "http://Appstar.store/"
+        ]
+      },
+      {
+        "version": "1.0",
+        "date": "2026-04-20",
+        "size": 0,
+        "downloadURL": "http://Appstar.store/",
+        "localizedDescription": "لا قيود مع السايدلود\n⭐️\nاهم المميزات في Appstar:\n⬇️\nالتطبيقات الخارجية بدون مشاكل.\n🔣\nمكتبة عملاقة من التطبيقات الرائعة.\n📦\nتكرار التطبيقات لعدد غير محدود.\n🖌\nتخصيص للتطبيقات قبل التثبيت.\n🪄\nامكانية حقن التعديلات مع التطبيقات.\n☁\nيحتوي على نظامين لتنزيل التطبيقات.\n📅\nالتحديثات المستمرة .\n✅\nحزمة فريدة من التطبيقات الرائعة.\n⬇️\nتنزيل التطبيقات من المصادر والمواقع.\n🔔\nنظام الاشعارات الرائع.\nوهنالك الكثير لاكتشافة في Appstar.\nالاسعار (30000IQD - 30$)\nمع الضمان 6 اشهر من تاريخ الاشتراك .\nAppstar.store",
+        "minOSVersion": "15.0",
+        "telegramMessageId": 2319,
+        "telegramChannel": "appstar",
+        "telegramPostURL": "https://t.me/appstar/2319",
+        "sourceType": "external_link",
+        "externalLinks": [
+          "http://Appstar.store/"
+        ]
+      },
+      {
+        "version": "1.0",
+        "date": "2026-04-14",
+        "size": 0,
+        "downloadURL": "http://Appstar.store/",
+        "localizedDescription": "و في حال خسارة برشلونة",
+        "minOSVersion": "15.0",
+        "telegramMessageId": 2317,
+        "telegramChannel": "appstar",
+        "telegramPostURL": "https://t.me/appstar/2317",
+        "sourceType": "external_link",
+        "externalLinks": [
+          "http://Appstar.store/"
+        ]
+      },
+      {
+        "version": "1.1",
+        "date": "2026-06-27",
+        "size": 0,
+        "downloadURL": "http://Appstar.store/",
+        "localizedDescription": "ستاريو 1.1 Stario\nتحسينات وتعديلات كثيرة في نظام المشغل\nتحسينات هنا وهناك في الواجهات\nمتوفر على\nAppstar.store\nوكملف على\n@ipastar\n@Alibusut",
+        "minOSVersion": "15.0",
+        "telegramMessageId": 2355,
+        "telegramChannel": "appstar",
+        "telegramPostURL": "https://t.me/appstar/2355",
+        "sourceType": "external_link",
+        "externalLinks": [
+          "http://Appstar.store/"
+        ]
+      },
+      {
+        "version": "1.0",
+        "date": "2026-09-03",
+        "size": 0,
+        "downloadURL": "http://apps.apple.com/app/id6787372614",
+        "localizedDescription": "حرام ميوت\nتطبيق بسيط لكتم صوت الموسقى في الفيديوات\napps.apple.com/app/id6787372614\n@Appstar",
+        "minOSVersion": "15.0",
+        "telegramMessageId": 2377,
+        "telegramChannel": "appstar",
+        "telegramPostURL": "https://t.me/appstar/2377",
+        "sourceType": "external_link",
+        "externalLinks": [
+          "http://apps.apple.com/app/id6787372614"
+        ]
+      },
+      {
+        "version": "1.0",
+        "date": "2026-08-24",
+        "size": 0,
+        "downloadURL": "https://bawa-app.netlify.app/",
+        "localizedDescription": "يمكنك تجربة \"باوع\"\nالتطبيق الترفيهي الرائع اللذي يحتوي على اكثر من مزود للمحتوى الترفيهي مع امكانية تنزيل المحتوى\nhttps://bawa-app.netlify.app\n@Appstar",
+        "minOSVersion": "15.0",
+        "telegramMessageId": 2375,
+        "telegramChannel": "appstar",
+        "telegramPostURL": "https://t.me/appstar/2375",
+        "sourceType": "external_link",
+        "externalLinks": [
+          "https://bawa-app.netlify.app/"
+        ]
+      },
+      {
+        "version": "1.0",
+        "date": "2026-08-24",
+        "size": 0,
+        "downloadURL": "https://cinemanas.netlify.app/",
+        "localizedDescription": "🩷\nسينمانا\n.\n🐝\nبيـكـرام\n.\n💬\nتيليدارك\nاضغط على اسم التطبيق للتثبيت التطبيقات موقعة بشهادة HSBC Bank plc المؤقتة\nتثبيت بدون توقف\n@Appstar",
+        "minOSVersion": "15.0",
+        "telegramMessageId": 2374,
+        "telegramChannel": "appstar",
+        "telegramPostURL": "https://t.me/appstar/2374",
+        "sourceType": "external_link",
+        "externalLinks": [
+          "https://cinemanas.netlify.app/"
+        ]
+      },
+      {
+        "version": "1.0",
+        "date": "2026-08-07",
+        "size": 0,
+        "downloadURL": "http://archive.org/",
+        "localizedDescription": "ليش موقع الارشيف محظور بالعراق؟\narchive.org\nقبل فتره شفت واحد ناشر يكول الحكومة حظرته لان بي مكتبة عملاقة من الكتب والدراسات ..الخ وما يريدون الشعب يتثقف\nهو مو هذا السبب. تتذكر العلوية من سوت حظر للمواقع الاباحية؟؟ من جانت وزيرة.\nموقع الارشيف يحتوي على ارشيف من الانترنت ويشمل المواقع الاباحية ايضا، لذلك انشمل بالحظر وسلامتك\nهل راح يرفعون الحظر عنه؟\nوالله ما ادري بقت يم معاليه\n@Appstar",
+        "minOSVersion": "15.0",
+        "telegramMessageId": 2367,
+        "telegramChannel": "appstar",
+        "telegramPostURL": "https://t.me/appstar/2367",
+        "sourceType": "external_link",
+        "externalLinks": [
+          "http://archive.org/"
+        ]
+      },
+      {
+        "version": "2.0.6",
+        "date": "2026-07-28",
+        "size": 0,
+        "downloadURL": "http://pengu.uk/",
+        "localizedDescription": "ستريميو 2.0.6 التحديث الجديد\nاكبر مكتبة ترفيهية بالعالم\n• يدعم جودات 4k.\n• يدعم اضافات التورينت وروابط magnet.\n• يدعم الترجمات للغات عديدة.\nاهم الاضافات\npengu.uk\n-\nnaitor\nالتطبيق متوفر على Appstar.store\n@Appstar",
+        "minOSVersion": "15.0",
+        "telegramMessageId": 2365,
+        "telegramChannel": "appstar",
+        "telegramPostURL": "https://t.me/appstar/2365",
+        "sourceType": "external_link",
+        "externalLinks": [
+          "http://pengu.uk/"
+        ]
+      },
+      {
+        "version": "1.0",
+        "date": "2026-11-18",
+        "size": 0,
+        "downloadURL": "https://cinemanas.netlify.app/",
+        "localizedDescription": "🩷\nسينمانا\n.\n🐝\nبيـكـرام\n.\n💬\nتيليدارك\n.\nاضغط على اسم التطبيق للتثبيت التطبيقات موقعة بشهادة chengdu المؤقتة\nتثبيت بدون توقف\n@Appstar",
+        "minOSVersion": "15.0",
+        "telegramMessageId": 2396,
+        "telegramChannel": "appstar",
+        "telegramPostURL": "https://t.me/appstar/2396",
+        "sourceType": "external_link",
+        "externalLinks": [
+          "https://cinemanas.netlify.app/"
+        ]
+      },
+      {
+        "version": "1.0",
+        "date": "2026-10-19",
+        "size": 0,
+        "downloadURL": "https://cinemanas.netlify.app/",
+        "localizedDescription": "🩷\nسينمانا\n.\n🐝\nبيـكـرام\n.\n💬\nتيليدارك\nاضغط على اسم التطبيق للتثبيت التطبيقات موقعة بشهادة Rakuten المؤقتة\nتثبيت بدون توقف\n@Appstar",
+        "minOSVersion": "15.0",
+        "telegramMessageId": 2388,
+        "telegramChannel": "appstar",
+        "telegramPostURL": "https://t.me/appstar/2388",
+        "sourceType": "external_link",
+        "externalLinks": [
+          "https://cinemanas.netlify.app/"
+        ]
+      },
+      {
+        "version": "1.0",
+        "date": "2026-10-19",
+        "size": 0,
+        "downloadURL": "http://apps.apple.com/app/id6800266871",
+        "localizedDescription": "تزييف الموقع وتغييره على الايفون\nالموضوع جان يحتاج حاسوب\n💻\nاما الان هالشي صار من الماضي\nمن خلال لوكيشن لاب صار تكدر تغير موقع الجهاز بشكل احترافي الى اي موقع اخر\n• بالبداية نزل تطبيق LL pair ولكويشن لاب\nاعمل اقتران للتطبيق\nالاعدادات > الخصوصية والامان > نمط المطور > واختار pair with llpair\n• شارك ملف pairing file الى locationlab\n•شغل الـvpn المحلي داخل لوكيشن لاب.\nوصار تكدر تغير اللوكيشن بجهازك الى اي لوكيشن اخر\nعلما انو الوقت والطقس راح يتغير مع اللوكيشن اللي راح تختارة\napps.apple.com/app/id6800266871\napps.apple.com/app/id6819981217\n@Appstar",
+        "minOSVersion": "15.0",
+        "telegramMessageId": 2387,
+        "telegramChannel": "appstar",
+        "telegramPostURL": "https://t.me/appstar/2387",
+        "sourceType": "external_link",
+        "externalLinks": [
+          "http://apps.apple.com/app/id6800266871"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "ستاريو Stario",
+    "bundleIdentifier": "com.example.source.stario",
+    "developerName": "@appstar",
+    "subtitle": "ستاريو Stario",
+    "localizedDescription": "ستاريو Stario\nصار متاح على ابستور\napps.apple.com/app/id6818545916",
+    "versions": [
+      {
+        "version": "1.0",
+        "date": "2026-10-14",
+        "size": 0,
+        "downloadURL": "http://apps.apple.com/app/id6818545916",
+        "localizedDescription": "ستاريو Stario\nصار متاح على ابستور\napps.apple.com/app/id6818545916",
+        "minOSVersion": "15.0",
+        "telegramMessageId": 2385,
+        "telegramChannel": "appstar",
+        "telegramPostURL": "https://t.me/appstar/2385",
+        "sourceType": "external_link",
+        "externalLinks": [
+          "http://apps.apple.com/app/id6818545916"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "فاتي سكور Fati score",
+    "bundleIdentifier": "com.example.source.fati.score",
+    "developerName": "@appstar",
+    "subtitle": "فاتي سكور Fati score",
+    "localizedDescription": "فاتي سكور Fati score\nتطبيق رائع لمشاهدة الاحداث الرياضية المباشرة\napps.apple.com/app/id6810414411\n@Appstar",
+    "versions": [
+      {
+        "version": "1.0",
+        "date": "2026-09-24",
+        "size": 0,
+        "downloadURL": "http://apps.apple.com/app/id6810414411",
+        "localizedDescription": "فاتي سكور Fati score\nتطبيق رائع لمشاهدة الاحداث الرياضية المباشرة\napps.apple.com/app/id6810414411\n@Appstar",
+        "minOSVersion": "15.0",
+        "telegramMessageId": 2382,
+        "telegramChannel": "appstar",
+        "telegramPostURL": "https://t.me/appstar/2382",
+        "sourceType": "external_link",
+        "externalLinks": [
+          "http://apps.apple.com/app/id6810414411"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "كوكل تطلق تطبيقها الجديد Edg gallery",
+    "bundleIdentifier": "com.example.source.edg.gallery",
+    "developerName": "@appstar",
+    "subtitle": "كوكل تطلق تطبيقها الجديد Edg gallery",
+    "localizedDescription": "كوكل تطلق تطبيقها الجديد Edg gallery\nالتطبيق يوفرلك تنزيل نماذج ذكاء اصطناعي على جهازك واستخدامها\nبدون انترنت\nبدون انترنت\nبدون نت\n🚀\napps.apple.com/app/id6749645337\n@Appstar",
+    "versions": [
+      {
+        "version": "1.0",
+        "date": "2026-03-07",
+        "size": 0,
+        "downloadURL": "http://apps.apple.com/app/id6749645337",
+        "localizedDescription": "كوكل تطلق تطبيقها الجديد Edg gallery\nالتطبيق يوفرلك تنزيل نماذج ذكاء اصطناعي على جهازك واستخدامها\nبدون انترنت\nبدون انترنت\nبدون نت\n🚀\napps.apple.com/app/id6749645337\n@Appstar",
+        "minOSVersion": "15.0",
+        "telegramMessageId": 2291,
+        "telegramChannel": "appstar",
+        "telegramPostURL": "https://t.me/appstar/2291",
+        "sourceType": "external_link",
+        "externalLinks": [
+          "http://apps.apple.com/app/id6749645337"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "لكيت منشورات مثل مشورات الفيسبوك بسنه 2012",
+    "bundleIdentifier": "com.example.source.2012",
+    "developerName": "@appstar",
+    "subtitle": "لكيت منشورات مثل مشورات الفيسبوك بسنه 2012",
+    "localizedDescription": "لكيت منشورات مثل مشورات الفيسبوك بسنه 2012\nنسبة 90‎%‎ من المستخدمين اسمهم كرار\nالتطبيق عراقي محلي مع ذلك شفت محتوى اجنبي منين اجه ما ادري\nنوع المحتوى مشكل تريده تيكتوك تريده انستكرام تريده سبوتيفاي\nلكيت بنيه يوزرها يدل على ان اسمها \"زهورة\" منشوراتها حلوه مما اثار فضولي ومشاعري فحاولت اراسلها اكتشفت انو التطبيق ما بي دردشة فاختنققت اريد اراسلها شلووووون\nبعيدا عن التصميم والمشاكل البرمجية كون التطبيق بنسخته الاولية\nهاي تجربتي الشخصية مع تطبيق \"دجلتي\" اللي هو منصة تواصل عراقية جديدة وتنافس فيسبوك وتيكتوك حسب ما قال الاخرون\nواني بصراحة ما اشوفه منافس حتى لجبس ابو جنه\nمع ذلك ساستمر بالدعم والترويج لهذه المنصة مادامت زهورة موجودة هناك\nhttps://apps.apple.com/app/id6768583673\n@Appstar",
+    "versions": [
+      {
+        "version": "1.0",
+        "date": "2026-07-05",
+        "size": 0,
+        "downloadURL": "https://apps.apple.com/app/id6768583673",
+        "localizedDescription": "لكيت منشورات مثل مشورات الفيسبوك بسنه 2012\nنسبة 90‎%‎ من المستخدمين اسمهم كرار\nالتطبيق عراقي محلي مع ذلك شفت محتوى اجنبي منين اجه ما ادري\nنوع المحتوى مشكل تريده تيكتوك تريده انستكرام تريده سبوتيفاي\nلكيت بنيه يوزرها يدل على ان اسمها \"زهورة\" منشوراتها حلوه مما اثار فضولي ومشاعري فحاولت اراسلها اكتشفت انو التطبيق ما بي دردشة فاختنققت اريد اراسلها شلووووون\nبعيدا عن التصميم والمشاكل البرمجية كون التطبيق بنسخته الاولية\nهاي تجربتي الشخصية مع تطبيق \"دجلتي\" اللي هو منصة تواصل عراقية جديدة وتنافس فيسبوك وتيكتوك حسب ما قال الاخرون\nواني بصراحة ما اشوفه منافس حتى لجبس ابو جنه\nمع ذلك ساستمر بالدعم والترويج لهذه المنصة مادامت زهورة موجودة هناك\nhttps://apps.apple.com/app/id6768583673\n@Appstar",
+        "minOSVersion": "15.0",
+        "telegramMessageId": 2361,
+        "telegramChannel": "appstar",
+        "telegramPostURL": "https://t.me/appstar/2361",
+        "sourceType": "external_link",
+        "externalLinks": [
+          "https://apps.apple.com/app/id6768583673"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "لوكينجر Locanger",
+    "bundleIdentifier": "com.example.source.locanger",
+    "developerName": "@appstar",
+    "subtitle": "لوكينجر Locanger",
+    "localizedDescription": "لوكينجر Locanger\n📍\nغير موقع جهازك الى اي موقع اخر\n📍\nبدون الحاجة الى حاسوب او جيلبريك.\nاوضاع متعددة:\n•الوضع الثابت.\n•وضع المشي.\n•وضع الدراجة.\n•وضع السيارة.\n•وضع الطيارة.\nمع امكانية التجوال في الاماكن والشوارع من خلال الجويستك يعمل في وضع الوايفاي والبيانات الخلوية ايضا.\nمتوفر على Appstar.store\n😀\nGithub\n@ipastar\n@Alibusut",
+    "versions": [
+      {
+        "version": "1.0",
+        "date": "2026-10-24",
+        "size": 0,
+        "downloadURL": "https://github.com/alibusut/Locanger-App",
+        "localizedDescription": "لوكينجر Locanger\n📍\nغير موقع جهازك الى اي موقع اخر\n📍\nبدون الحاجة الى حاسوب او جيلبريك.\nاوضاع متعددة:\n•الوضع الثابت.\n•وضع المشي.\n•وضع الدراجة.\n•وضع السيارة.\n•وضع الطيارة.\nمع امكانية التجوال في الاماكن والشوارع من خلال الجويستك يعمل في وضع الوايفاي والبيانات الخلوية ايضا.\nمتوفر على Appstar.store\n😀\nGithub\n@ipastar\n@Alibusut",
+        "minOSVersion": "15.0",
+        "telegramMessageId": 2391,
+        "telegramChannel": "appstar",
+        "telegramPostURL": "https://t.me/appstar/2391",
+        "sourceType": "external_link",
+        "externalLinks": [
+          "https://github.com/alibusut/Locanger-App"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "مجاني لفترة Pdf office pro",
+    "bundleIdentifier": "com.example.source.pdf.office.pro",
+    "developerName": "@appstar",
+    "subtitle": "مجاني لفترة Pdf office pro",
+    "localizedDescription": "مجاني لفترة Pdf office pro\nالسعر\nالسابق 20$\nمشتريات مجانية داخل التطبيق ايضا\nالتطبيق احترافي في استعراض وتحرير المستندات والـPDF\napps.apple.com/app/id1519099937\n@Appstar",
+    "versions": [
+      {
+        "version": "1.0",
+        "date": "2026-03-07",
+        "size": 0,
+        "downloadURL": "http://apps.apple.com/app/id1519099937",
+        "localizedDescription": "مجاني لفترة Pdf office pro\nالسعر\nالسابق 20$\nمشتريات مجانية داخل التطبيق ايضا\nالتطبيق احترافي في استعراض وتحرير المستندات والـPDF\napps.apple.com/app/id1519099937\n@Appstar",
+        "minOSVersion": "15.0",
+        "telegramMessageId": 2288,
+        "telegramChannel": "appstar",
+        "telegramPostURL": "https://t.me/appstar/2288",
+        "sourceType": "external_link",
+        "externalLinks": [
+          "http://apps.apple.com/app/id1519099937"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "نوفاكرام Novagrqm",
+    "bundleIdentifier": "com.example.source.novagrqm",
+    "developerName": "@appstar",
+    "subtitle": "نوفاكرام Novagrqm",
+    "localizedDescription": "نوفاكرام Novagrqm\nتلكرام بمميزات اضافية ممتازة\n👻\nوضع الشبح (رسائل - ستوريات).\n💬\nابقاء الرسائل المحذوفة.\n⬇️\nتنزيل الستوريات.\n✏️\nعرض سجل تعديل الرسايل.\n🔒\nقفل الدردشات واخفائها.\n🎞\nرفع فيديو دائري من الاستوديو.\n📝\nالفرز التلقائي للمحادثات.\n🤖\nالبوتات المدمجة (تنزيل، ترجمة .. الخ)\n👥\nتجاوز الحد الأقصى للحسابات.\n✨\nمميزات اخرى كثيييرة…\napps.apple.com/app/id6768202244\nالتطبيق ممكن ينحذف او هاي الميزات تختفي بالتحديثات القادمة\n@Appstar",
+    "versions": [
+      {
+        "version": "1.0",
+        "date": "2026-09-26",
+        "size": 0,
+        "downloadURL": "http://apps.apple.com/app/id6768202244",
+        "localizedDescription": "نوفاكرام Novagrqm\nتلكرام بمميزات اضافية ممتازة\n👻\nوضع الشبح (رسائل - ستوريات).\n💬\nابقاء الرسائل المحذوفة.\n⬇️\nتنزيل الستوريات.\n✏️\nعرض سجل تعديل الرسايل.\n🔒\nقفل الدردشات واخفائها.\n🎞\nرفع فيديو دائري من الاستوديو.\n📝\nالفرز التلقائي للمحادثات.\n🤖\nالبوتات المدمجة (تنزيل، ترجمة .. الخ)\n👥\nتجاوز الحد الأقصى للحسابات.\n✨\nمميزات اخرى كثيييرة…\napps.apple.com/app/id6768202244\nالتطبيق ممكن ينحذف او هاي الميزات تختفي بالتحديثات القادمة\n@Appstar",
+        "minOSVersion": "15.0",
+        "telegramMessageId": 2383,
+        "telegramChannel": "appstar",
+        "telegramPostURL": "https://t.me/appstar/2383",
+        "sourceType": "external_link",
+        "externalLinks": [
+          "http://apps.apple.com/app/id6768202244"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "يمكنك تثبيت ملفات ipa من خلال ابستار",
+    "bundleIdentifier": "com.example.source.ipa",
+    "developerName": "@appstar",
+    "subtitle": "IPA.ipa",
+    "localizedDescription": "يمكنك تثبيت ملفات ipa من خلال ابستار\nالطريقة الاسرع في الكوكب لتثبيت اي تطبيق خارجي\nAppstar.store\n@Appstar",
+    "versions": [
+      {
+        "version": "1.0",
+        "date": "2026-09-05",
+        "size": 0,
+        "downloadURL": "http://Appstar.store/",
+        "localizedDescription": "يمكنك تثبيت ملفات ipa من خلال ابستار\nالطريقة الاسرع في الكوكب لتثبيت اي تطبيق خارجي\nAppstar.store\n@Appstar",
+        "minOSVersion": "15.0",
+        "telegramMessageId": 2378,
+        "telegramChannel": "appstar",
+        "telegramPostURL": "https://t.me/appstar/2378",
+        "sourceType": "external_link",
+        "externalLinks": [
+          "http://Appstar.store/"
+        ]
+      },
+      {
+        "version": "1.0",
+        "date": "2026-11-28",
+        "size": 581959680,
+        "downloadURL": "https://t.me/ipaomtk/8134?embed=1&mode=tme&file=IPA.ipa",
+        "localizedDescription": "👑\nFREE FIRE\n📱\nTutorial\n👑\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🕹️\nChannel\nClick Here\n🕹️\nChannel B\nClick Here\n🔧\nIPA website\nClick Here\n🔧\nIPA website\nB\nClick Here\n🤖\nApk website\nClick Here\n✒️\nBuy Certificates\nClick Here",
+        "minOSVersion": "15.0",
+        "telegramMessageId": 8134,
         "telegramChannel": "ipaomtk"
       }
     ]
   },
   {
-    "name": "📁VivaCut Pro 4.5.0",
-    "bundleIdentifier": "com.example.source.vivacut.pro.4.5.0",
-    "developerName": "@ipaomtk",
-    "subtitle": "📁VivaCut Pro 4.5.0.ipa",
-    "localizedDescription": "👑\nViva Cut Pro\n📱\nEdit Your  Videos With The Viva Cut pro\n⚙️\nFeatures\n🎆\n🌐\nPro Unlocked\n🕓\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🕹️\nChannel\nClick Here\n🕹️\nChannel B\nClick Here\n🔧\nIPA website\nClick Here\n🔧\nIPA website\nB\nClick Here\n🤖\nApk website\nClick Here\n✒️\nBuy Certificates\nClick Here",
+    "name": "‏ تطبيق دربونة - بديل ويز",
+    "bundleIdentifier": "com.example.source.-",
+    "developerName": "@appstar",
+    "subtitle": "‏ تطبيق دربونة - بديل ويز",
+    "localizedDescription": "‏ تطبيق دربونة - بديل ويز\n‏من إنتاجات العتبة العباسية المقدسة، يأتي تطبيق دربونة للملاحة بميزات متعددة، أبرزها:\n‏• خرائط العراق: البحث عن الأماكن والشوارع وتحديد الوجهات.\n‏• الملاحة بدون إنترنت: تنزيل خريطة المحافظة أو خريطة العراق كاملة واستخدامها دون اتصال بالشبكة.\n‏• الملاحة والتوجيه: تحديد الطريق المناسب للوصول إلى وجهتك وتتبع مسارك.\n‏• الازدحامات المرورية: متابعة حركة السير واستكشاف طرق بديلة.\n‏• التنبيهات المرورية: الإبلاغ عن الحوادث وأعمال الطرق والمخاطر.\n‏• البحث عن الأماكن القريبة: العثور على الخدمات والوجهات المحيطة بك.\n‏• تحديث المسار: استكشاف طرق بديلة عند تغيّر ظروف الطريق.\napps.apple.com/app/id6823260015\n@Appstar",
     "versions": [
       {
-        "version": "4.5.0",
-        "date": "2026-11-28",
-        "size": 217369804,
-        "downloadURL": "https://t.me/ipaomtk/8400?embed=1&mode=tme&file=%F0%9F%93%81VivaCut%20Pro%204.5.0.ipa",
-        "localizedDescription": "👑\nViva Cut Pro\n📱\nEdit Your  Videos With The Viva Cut pro\n⚙️\nFeatures\n🎆\n🌐\nPro Unlocked\n🕓\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🕹️\nChannel\nClick Here\n🕹️\nChannel B\nClick Here\n🔧\nIPA website\nClick Here\n🔧\nIPA website\nB\nClick Here\n🤖\nApk website\nClick Here\n✒️\nBuy Certificates\nClick Here",
+        "version": "1.0",
+        "date": "2026-10-27",
+        "size": 0,
+        "downloadURL": "http://apps.apple.com/app/id6823260015",
+        "localizedDescription": "‏ تطبيق دربونة - بديل ويز\n‏من إنتاجات العتبة العباسية المقدسة، يأتي تطبيق دربونة للملاحة بميزات متعددة، أبرزها:\n‏• خرائط العراق: البحث عن الأماكن والشوارع وتحديد الوجهات.\n‏• الملاحة بدون إنترنت: تنزيل خريطة المحافظة أو خريطة العراق كاملة واستخدامها دون اتصال بالشبكة.\n‏• الملاحة والتوجيه: تحديد الطريق المناسب للوصول إلى وجهتك وتتبع مسارك.\n‏• الازدحامات المرورية: متابعة حركة السير واستكشاف طرق بديلة.\n‏• التنبيهات المرورية: الإبلاغ عن الحوادث وأعمال الطرق والمخاطر.\n‏• البحث عن الأماكن القريبة: العثور على الخدمات والوجهات المحيطة بك.\n‏• تحديث المسار: استكشاف طرق بديلة عند تغيّر ظروف الطريق.\napps.apple.com/app/id6823260015\n@Appstar",
         "minOSVersion": "15.0",
-        "telegramMessageId": 8400,
+        "telegramMessageId": 2392,
+        "telegramChannel": "appstar",
+        "telegramPostURL": "https://t.me/appstar/2392",
+        "sourceType": "external_link",
+        "externalLinks": [
+          "http://apps.apple.com/app/id6823260015"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "📁Free fire",
+    "bundleIdentifier": "com.example.source.free.fire",
+    "developerName": "@ipaomtk",
+    "subtitle": "📁Free fire _1.118.1_1767355276.ipa",
+    "localizedDescription": "👑\nFREE FIRE\nIPA\n📱\n😄\nTUTORIAL\nCLICK HERE\n⚙️\nFeatures\n🎆\n😄\nA lot\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🕹️\nChannel\nClick Here\n🕹️\nChannel B\nClick Here\n🔧\nIPA website\nClick Here\n🔧\nIPA website\nB\nClick Here\n🤖\nApk website\nClick Here",
+    "versions": [
+      {
+        "version": "1.118.1",
+        "date": "2026-11-28",
+        "size": 533200896,
+        "downloadURL": "https://t.me/ipaomtk/9055?embed=1&mode=tme&file=%F0%9F%93%81Free%20fire%20_1.118.1_1767355276.ipa",
+        "localizedDescription": "👑\nFREE FIRE\nIPA\n📱\n😄\nTUTORIAL\nCLICK HERE\n⚙️\nFeatures\n🎆\n😄\nA lot\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🕹️\nChannel\nClick Here\n🕹️\nChannel B\nClick Here\n🔧\nIPA website\nClick Here\n🔧\nIPA website\nB\nClick Here\n🤖\nApk website\nClick Here",
+        "minOSVersion": "15.0",
+        "telegramMessageId": 9055,
+        "telegramChannel": "ipaomtk"
+      },
+      {
+        "version": "1.0",
+        "date": "2026-11-28",
+        "size": 532152320,
+        "downloadURL": "https://t.me/ipaomtk/8325?embed=1&mode=tme&file=%F0%9F%93%81Free%20Fire.ipa",
+        "localizedDescription": "👑\nFREE FIRE\nIPA\n📱\n⚙️\nFeatures\n🎆\n🎚️\nAIM B*T\n🎚️\nESP AIM 360\n🎚️\nAIM180\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🕹️\nChannel\nClick Here\n🕹️\nChannel B\nClick Here\n🔧\nIPA website\nClick Here\n🔧\nIPA website\nB\nClick Here\n🤖\nApk website\nClick Here\n✒️\nBuy Certificates\nClick Here",
+        "minOSVersion": "15.0",
+        "telegramMessageId": 8325,
         "telegramChannel": "ipaomtk"
       }
     ]
@@ -796,20 +1941,39 @@
     ]
   },
   {
-    "name": "IPA",
-    "bundleIdentifier": "com.example.source.ipa",
+    "name": "📁THÉ WALKING DEAD",
+    "bundleIdentifier": "com.example.source.th.walking.dead",
     "developerName": "@ipaomtk",
-    "subtitle": "IPA.ipa",
-    "localizedDescription": "👑\nFREE FIRE\n📱\nTutorial\n👑\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🕹️\nChannel\nClick Here\n🕹️\nChannel B\nClick Here\n🔧\nIPA website\nClick Here\n🔧\nIPA website\nB\nClick Here\n🤖\nApk website\nClick Here\n✒️\nBuy Certificates\nClick Here",
+    "subtitle": "📁THÉ WALKING DEAD.ipa",
+    "localizedDescription": "👑\nTWD\n📱\n⚙️\nFeatures\n🎆\n🌐\nAll episodes are open.\n🕓\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🕹️\nChannel\nClick Here\n🕹️\nChannel B\nClick Here\n🔧\nIPA website\nClick Here\n🔧\nIPA website\nB\nClick Here\n🤖\nApk website\nClick Here\n✒️\nBuy Certificates\nClick Here",
     "versions": [
       {
         "version": "1.0",
         "date": "2026-11-28",
-        "size": 581959680,
-        "downloadURL": "https://t.me/ipaomtk/8134?embed=1&mode=tme&file=IPA.ipa",
-        "localizedDescription": "👑\nFREE FIRE\n📱\nTutorial\n👑\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🕹️\nChannel\nClick Here\n🕹️\nChannel B\nClick Here\n🔧\nIPA website\nClick Here\n🔧\nIPA website\nB\nClick Here\n🤖\nApk website\nClick Here\n✒️\nBuy Certificates\nClick Here",
+        "size": 344247500,
+        "downloadURL": "https://t.me/ipaomtk/8536?embed=1&mode=tme&file=%F0%9F%93%81TH%C3%89%20WALKING%20DEAD.ipa",
+        "localizedDescription": "👑\nTWD\n📱\n⚙️\nFeatures\n🎆\n🌐\nAll episodes are open.\n🕓\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🕹️\nChannel\nClick Here\n🕹️\nChannel B\nClick Here\n🔧\nIPA website\nClick Here\n🔧\nIPA website\nB\nClick Here\n🤖\nApk website\nClick Here\n✒️\nBuy Certificates\nClick Here",
         "minOSVersion": "15.0",
-        "telegramMessageId": 8134,
+        "telegramMessageId": 8536,
+        "telegramChannel": "ipaomtk"
+      }
+    ]
+  },
+  {
+    "name": "📁VivaCut Pro 4.5.0",
+    "bundleIdentifier": "com.example.source.vivacut.pro.4.5.0",
+    "developerName": "@ipaomtk",
+    "subtitle": "📁VivaCut Pro 4.5.0.ipa",
+    "localizedDescription": "👑\nViva Cut Pro\n📱\nEdit Your  Videos With The Viva Cut pro\n⚙️\nFeatures\n🎆\n🌐\nPro Unlocked\n🕓\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🕹️\nChannel\nClick Here\n🕹️\nChannel B\nClick Here\n🔧\nIPA website\nClick Here\n🔧\nIPA website\nB\nClick Here\n🤖\nApk website\nClick Here\n✒️\nBuy Certificates\nClick Here",
+    "versions": [
+      {
+        "version": "4.5.0",
+        "date": "2026-11-28",
+        "size": 217369804,
+        "downloadURL": "https://t.me/ipaomtk/8400?embed=1&mode=tme&file=%F0%9F%93%81VivaCut%20Pro%204.5.0.ipa",
+        "localizedDescription": "👑\nViva Cut Pro\n📱\nEdit Your  Videos With The Viva Cut pro\n⚙️\nFeatures\n🎆\n🌐\nPro Unlocked\n🕓\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🟣\n🕹️\nChannel\nClick Here\n🕹️\nChannel B\nClick Here\n🔧\nIPA website\nClick Here\n🔧\nIPA website\nB\nClick Here\n🤖\nApk website\nClick Here\n✒️\nBuy Certificates\nClick Here",
+        "minOSVersion": "15.0",
+        "telegramMessageId": 8400,
         "telegramChannel": "ipaomtk"
       }
     ]
